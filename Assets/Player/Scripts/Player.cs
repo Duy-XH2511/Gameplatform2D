@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -22,7 +23,6 @@ public class Player : MonoBehaviour
     [SerializeField] private float dashCooldown = 0.5f;
 
     [Header("Combat")]
-    [SerializeField] private Weapon startingWeaponPrefab;
     [SerializeField] private Transform weaponHolder;
     [SerializeField] private Vector2 heldWeaponOffset = new Vector2(1.1f, 0.1f);
     [SerializeField] private Vector2 spellSpawnOffset = new Vector2(0.65f, 0.1f);
@@ -30,6 +30,7 @@ public class Player : MonoBehaviour
     [SerializeField, Min(0f)] private float castDuration = 0.15f;
 
     private Weapon equippedWeapon;
+    private readonly List<Collider2D> pickupOverlaps = new List<Collider2D>();
     private CombatCooldown combatCooldown;
     private bool attackPressed;
     public bool HasWeapon => equippedWeapon != null && equippedWeapon.isActiveAndEnabled && equippedWeapon.Owner == this;
@@ -86,8 +87,6 @@ public class Player : MonoBehaviour
         CombatState = new PlayerCombatState(this, StateMachine);
         combatCooldown = new CombatCooldown(spellCooldown);
         Health.Died += HandleDeath;
-        if (startingWeaponPrefab != null)
-            EquipWeapon(Instantiate(startingWeaponPrefab));
     }
 
     private void Start()
@@ -122,6 +121,37 @@ public class Player : MonoBehaviour
     {
         if (context.performed && CanCastSpell)
             attackPressed = true;
+    }
+
+    public void OnPickWeapon(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+            TryPickWeapon();
+    }
+
+    public bool TryPickWeapon()
+    {
+        if (Health.IsDead)
+            return false;
+
+        Rb.Overlap(new ContactFilter2D { useTriggers = true }, pickupOverlaps);
+        Weapon nearestWeapon = null;
+        float nearestDistance = float.PositiveInfinity;
+        foreach (Collider2D overlap in pickupOverlaps)
+        {
+            Weapon weapon = overlap.GetComponentInParent<Weapon>();
+            if (weapon == null || !weapon.CanBePickedUp)
+                continue;
+
+            float distance = (weapon.transform.position - transform.position).sqrMagnitude;
+            if (distance < nearestDistance)
+            {
+                nearestWeapon = weapon;
+                nearestDistance = distance;
+            }
+        }
+
+        return nearestWeapon != null && EquipWeapon(nearestWeapon);
     }
 
     public bool TryEnterCombat()

@@ -16,6 +16,7 @@ public sealed class Weapon : MonoBehaviour
 
     public SpellProjectile SpellPrefab => spellPrefab;
     public Player Owner => owner;
+    public bool CanBePickedUp => isActiveAndEnabled && owner == null && spellPrefab != null && Time.time >= pickupAllowedAt;
     public Animator Animator { get; private set; }
     public WeaponStateMachine StateMachine { get; private set; }
     public WeaponIdleState IdleState { get; private set; }
@@ -70,16 +71,6 @@ public sealed class Weapon : MonoBehaviour
         int stateHash = UnityEngine.Animator.StringToHash(stateName);
         if (Animator.HasState(0, stateHash))
             Animator.CrossFadeInFixedTime(stateHash, 0.03f, 0, 0f);
-    }
-
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (owner != null || Time.time < pickupAllowedAt)
-            return;
-
-        Player player = other.GetComponentInParent<Player>();
-        if (player != null)
-            player.EquipWeapon(this);
     }
 
     public bool EquipTo(Player player, Transform holder, Vector2 localOffset)

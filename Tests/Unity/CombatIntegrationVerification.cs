@@ -74,6 +74,9 @@ public static class CombatIntegrationVerification
     private static IEnumerator Verify()
     {
         Physics2D.simulationMode = SimulationMode2D.Script;
+        // Batch mode has no focused Game View; route simulated keyboard input to the player.
+        InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+        InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
         GameObject playerObject = new GameObject("TestPlayer", typeof(Rigidbody2D), typeof(BoxCollider2D), typeof(Animator));
         playerObject.SetActive(false);
         playerObject.tag = "Player";
@@ -103,7 +106,58 @@ public static class CombatIntegrationVerification
         Physics2D.SyncTransforms();
         Physics2D.Simulate(Time.fixedDeltaTime);
         yield return null;
-        Check(player.HasWeapon, "Scene pickup equips through a real Physics2D trigger.");
+        Check(!player.HasWeapon && pickup.Owner == null, "Walking into a weapon trigger does not auto-equip it.");
+
+        Keyboard keyboard = InputSystem.AddDevice<Keyboard>();
+        Mouse mouse = InputSystem.AddDevice<Mouse>();
+        PlayerInput input = playerObject.AddComponent<PlayerInput>();
+        input.notificationBehavior = PlayerNotifications.InvokeUnityEvents;
+        input.actions = AssetDatabase.LoadAssetAtPath<InputActionAsset>("Assets/Player/Input/Player.inputactions");
+        input.defaultActionMap = "Player";
+        InputAction pickAction = input.actions.FindAction("Player/Pick weapon", true);
+        // Rebind for this test to prove pickup follows Actions, not a hard-coded key.
+        pickAction.ApplyBindingOverride("<Keyboard>/f");
+        MethodInfo pickHandler = typeof(Player).GetMethod("OnPickWeapon");
+        Check(pickHandler != null, "Player provides the Pick weapon input callback.");
+        PlayerInput.ActionEvent pickEvent = new PlayerInput.ActionEvent(pickAction);
+        pickEvent.AddListener(context => pickHandler.Invoke(player, new object[] { context }));
+        PlayerInput.ActionEvent attackEvent = new PlayerInput.ActionEvent(input.actions.FindAction("Player/Attack"));
+        attackEvent.AddListener(player.OnAttack);
+        input.actionEvents = new[] { attackEvent, pickEvent };
+        input.SwitchCurrentControlScheme("Keyboard", keyboard, mouse);
+        input.ActivateInput();
+        input.SwitchCurrentActionMap("Player");
+
+        Weapon alternative = Object.Instantiate(prefab, new Vector3(0.4f, 0f, 0f), Quaternion.identity);
+        Physics2D.SyncTransforms();
+        InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.E));
+        InputSystem.Update();
+        Check(!player.HasWeapon, "The old binding does not pick up after Actions is rebound.");
+        InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.F));
+        InputSystem.Update();
+        Check(player.EquippedWeapon == pickup && alternative.Owner == null, "Pick weapon equips only the nearest overlapping weapon using the rebound key.");
+        InputSystem.Update();
+        Check(player.EquippedWeapon == pickup, "Holding the pickup button does not swap to another weapon.");
+
+        playerObject.transform.position = new Vector3(10f, 0f, 0f);
+        Physics2D.SyncTransforms();
+        PressPick(keyboard);
+        Check(player.EquippedWeapon == pickup && alternative.Owner == null, "Pressing pickup outside the trigger does not equip a distant weapon.");
+        playerObject.transform.position = Vector3.zero;
+        Physics2D.SyncTransforms();
+        PressPick(keyboard);
+        Check(player.EquippedWeapon == alternative && pickup.Owner == null && pickup.GetComponent<Collider2D>().enabled,
+              "Picking another weapon drops the previous weapon.");
+        Object.Destroy(alternative);
+        pickup.transform.position = Vector3.zero;
+        Physics2D.SyncTransforms();
+        PressPick(keyboard);
+        Check(!player.HasWeapon, "A freshly dropped weapon cannot be picked up during its cooldown.");
+        float pickupDeadline = Time.time + 0.55f;
+        while (Time.time < pickupDeadline)
+            yield return null;
+        PressPick(keyboard);
+        Check(player.EquippedWeapon == pickup, "A dropped weapon can be picked up after cooldown without leaving its trigger.");
         Check(pickup.transform.IsChildOf(player.transform), "Equipped weapon is attached to the player.");
         Check(!pickup.GetComponent<Collider2D>().enabled, "Equipped weapon disables its pickup collider.");
         Check(WeaponStateName(pickup) == "WeaponIdleState", "Equipped weapon starts in WeaponIdleState.");
@@ -201,18 +255,6 @@ public static class CombatIntegrationVerification
         yield return null;
 
         // Exercise the real Mouse binding, PlayerInput UnityEvent and Player.Update path.
-        Keyboard keyboard = InputSystem.AddDevice<Keyboard>();
-        Mouse mouse = InputSystem.AddDevice<Mouse>();
-        PlayerInput input = playerObject.AddComponent<PlayerInput>();
-        input.notificationBehavior = PlayerNotifications.InvokeUnityEvents;
-        input.actions = AssetDatabase.LoadAssetAtPath<InputActionAsset>("Assets/Player/Input/Player.inputactions");
-        input.defaultActionMap = "Player";
-        PlayerInput.ActionEvent attackEvent = new PlayerInput.ActionEvent(input.actions.FindAction("Player/Attack"));
-        attackEvent.AddListener(player.OnAttack);
-        input.actionEvents = new[] { attackEvent };
-        input.SwitchCurrentControlScheme("Keyboard", keyboard, mouse);
-        input.ActivateInput();
-        input.SwitchCurrentActionMap("Player");
         Get<CombatCooldown>(player, "combatCooldown").Tick(1f);
         player.StateMachine.Initialize(new PlayerState(player, player.StateMachine));
         Set(player, "castDuration", 10f);
@@ -247,12 +289,23 @@ public static class CombatIntegrationVerification
               Mathf.Abs(Mathf.DeltaAngle(pickup.transform.localEulerAngles.z, 0f)) < 1f,
               "Idle animation restores the upright wand pose.");
         typeof(Weapon).GetMethod("BeginCast").Invoke(pickup, new object[] { 1f });
-        InputSystem.RemoveDevice(mouse);
-        InputSystem.RemoveDevice(keyboard);
-
         player.Health.TakeDamage(999);
         Check(WeaponStateName(pickup) == "WeaponIdleState", "Player death cancels the weapon cast state.");
         Check(!player.TryCastSpell() && !player.TryEnterCombat(), "Dead player cannot cast or enter combat.");
+        Weapon deadPlayerPickup = Object.Instantiate(prefab, player.transform.position, Quaternion.identity);
+        Physics2D.SyncTransforms();
+        PressPick(keyboard);
+        Check(deadPlayerPickup.Owner == null && player.EquippedWeapon == pickup, "Dead player cannot pick up or swap weapons.");
+        InputSystem.RemoveDevice(mouse);
+        InputSystem.RemoveDevice(keyboard);
+    }
+
+    private static void PressPick(Keyboard keyboard)
+    {
+        InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+        InputSystem.Update();
+        InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.F));
+        InputSystem.Update();
     }
 
     private static void Set(object target, string field, object value) => target.GetType().GetField(field, BindingFlags.Instance | BindingFlags.NonPublic).SetValue(target, value);
