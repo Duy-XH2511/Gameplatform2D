@@ -126,7 +126,27 @@ public class Player : MonoBehaviour
     public void OnPickWeapon(InputAction.CallbackContext context)
     {
         if (context.performed)
-            TryPickWeapon();
+            TryInteract();
+    }
+
+    public bool TryInteract()
+    {
+        if (Health.IsDead) return false;
+        Rb.Overlap(new ContactFilter2D { useTriggers = true }, pickupOverlaps);
+        WeaponChest nearestChest = null;
+        float nearestDistance = float.PositiveInfinity;
+        foreach (Collider2D overlap in pickupOverlaps)
+        {
+            WeaponChest chest = overlap.GetComponentInParent<WeaponChest>();
+            if (chest == null || !chest.CanOpen) continue;
+            float distance = (chest.transform.position - transform.position).sqrMagnitude;
+            if (distance < nearestDistance)
+            {
+                nearestChest = chest;
+                nearestDistance = distance;
+            }
+        }
+        return nearestChest != null ? nearestChest.TryOpen(this) : TryPickWeapon();
     }
 
     public bool TryPickWeapon()

@@ -38,6 +38,8 @@ public static class CombatIntegrationVerification
     public static void Run()
     {
         CombatAssetGenerator.CreateAssets();
+        WeaponChestVerification.VerifySampleScene(Check);
+        WeaponChestVerification.PrepareReloadScene();
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         PlayerSettings.runInBackground = true;
         Application.runInBackground = true;
@@ -298,6 +300,10 @@ public static class CombatIntegrationVerification
         Check(deadPlayerPickup.Owner == null && player.EquippedWeapon == pickup, "Dead player cannot pick up or swap weapons.");
         InputSystem.RemoveDevice(mouse);
         InputSystem.RemoveDevice(keyboard);
+        WeaponChestVerification.VerifyLoot(Check);
+        yield return null; // Flush the loot fixtures destroyed at the end of the previous checks.
+        IEnumerator chestChecks = WeaponChestVerification.VerifyChest(Check);
+        while (chestChecks.MoveNext()) yield return chestChecks.Current;
     }
 
     private static void PressPick(Keyboard keyboard)

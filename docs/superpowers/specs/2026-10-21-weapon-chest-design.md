@@ -2,7 +2,7 @@
 
 Ngày: 21/10/2026.
 
-Trạng thái: thiết kế trong chat đã được người dùng đồng ý; tài liệu này chờ người dùng xem trước khi lập kế hoạch triển khai. Chưa triển khai tính năng.
+Trạng thái: người dùng đã duyệt tài liệu và yêu cầu triển khai ngày 21/10/2026. Kế hoạch tại `docs/superpowers/plans/2026-10-21-weapon-chest.md`.
 
 ## Mục tiêu và phạm vi
 
@@ -81,4 +81,4 @@ Do chưa có luồng chơi lại trong các script được kiểm tra, kế ho�
 
 ## Bước tiếp theo
 
-Người dùng xem tài liệu thiết kế này. Sau khi đồng ý với tài liệu, lập kế hoạch triển khai và chốt cách thực hiện trước khi viết code gameplay.
+Thực hiện kế hoạch đã lập theo yêu cầu code trực tiếp của người dùng; kiểm tra logic, Unity Play Mode, asset mẫu và liên kết SampleScene trước khi bàn giao.

@@ -11336,6 +11336,7 @@ GameObject:
   - component: {fileID: 1281016611}
   - component: {fileID: 1281016612}
   - component: {fileID: 1281016613}
+  - component: {fileID: 1281016614}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -14771,6 +14772,49 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a7083740d046a07488e0c555b49d9084, type: 3}
+--- !u!114 &1281016614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281016605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b0035cedb19473a88c730e0bde273fd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::RestartOnDeath
+  restartDelay: 1.5
+--- !u!1001 &1800001000
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8727632149420551816, guid: a7a9084897c81a24c81ba741c8dce234, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 8727632149420551816, guid: a7a9084897c81a24c81ba741c8dce234, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 8727632149420551816, guid: a7a9084897c81a24c81ba741c8dce234, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a9084897c81a24c81ba741c8dce234, type: 3}
+--- !u!4 &1800001001 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8727632149420551816, guid: a7a9084897c81a24c81ba741c8dce234, type: 3}
+  m_PrefabInstance: {fileID: 1800001000}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -14792,3 +14836,4 @@ SceneRoots:
   - {fileID: 1804661910}
   - {fileID: 3754870196330310294}
   - {fileID: 2511563970837204859}
+  - {fileID: 1800001001}
