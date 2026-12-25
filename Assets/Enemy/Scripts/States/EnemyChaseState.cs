@@ -14,6 +14,18 @@ public class EnemyChaseState : EnemyState
 
     public override void Update()
     {
+        if (enemy.TryStartGuard()) return;
+
+        if (enemy.IsPlayerInAttackRange())
+        {
+            if (enemy.CanAttack)
+                stateMachine.ChangeState(enemy.AttackState);
+            else
+                enemy.StopMovement();
+
+            return;
+        }
+
         if (!enemy.CanSeePlayer())
         {
             enemy.StopMovement();
@@ -21,38 +33,6 @@ public class EnemyChaseState : EnemyState
             return;
         }
 
-        float direction = enemy.Player.position.x > enemy.transform.position.x
-            ? 1f
-            : -1f;
-
-        enemy.Flip(direction);
-
-        if (enemy.CanAttack && enemy.IsPlayerInAttackRange())
-        {
-            stateMachine.ChangeState(enemy.AttackState);
-            return;
-        }
-
-        if (!enemy.IsGroundAhead())
-        {
-            enemy.StopMovement();
-            stateMachine.ChangeState(enemy.PatrolState);
-            return;
-        }
-
-        if (enemy.IsPlayerInAttackRange())
-        {
-            enemy.StopMovement();
-
-            if (enemy.CanAttack)
-                stateMachine.ChangeState(enemy.AttackState);
-
-            return;
-        }
-
-        enemy.Rb.linearVelocity = new Vector2(
-            direction * enemy.MoveSpeed,
-            enemy.Rb.linearVelocity.y
-        );
+        enemy.MoveTowardsPlayer();
     }
 }

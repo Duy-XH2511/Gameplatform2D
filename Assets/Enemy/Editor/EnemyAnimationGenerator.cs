@@ -14,7 +14,7 @@ public static class EnemyAnimationGenerator
         "Assets/Enemy/Golems_Free_Version/Golems_Free_Version/Golem_1/Blue/No_Swoosh_VFX/Golem_1_walk.png";
 
     private const string AnimationFolder = "Assets/Enemy/Animations";
-    private const string ScenePath = "Assets/Scenes/SampleScene.unity";
+    private const string ScenePath = "Assets/_Scenes/SampleScene.unity";
 
     [MenuItem("Tools/Enemy/Generate Golem Animations")]
     public static void Generate()

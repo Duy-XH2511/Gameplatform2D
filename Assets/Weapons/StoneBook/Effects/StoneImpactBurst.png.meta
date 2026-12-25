@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: b035354cd08b5cb1852d1fb61cb7c859
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 25131766441640175
+    second: StoneImpactBurst_00
+  - first:
+      213: 24478537954240685
+    second: StoneImpactBurst_01
+  - first:
+      213: 23218963359020515
+    second: StoneImpactBurst_02
+  - first:
+      213: 26776955634562443
+    second: StoneImpactBurst_03
+  - first:
+      213: 26968134059738486
+    second: StoneImpactBurst_04
+  - first:
+      213: 24349952086192932
+    second: StoneImpactBurst_05
+  - first:
+      213: 22924273137693830
+    second: StoneImpactBurst_06
+  - first:
+      213: 22565365343893914
+    second: StoneImpactBurst_07
+  - first:
+      213: 24405486245565720
+    second: StoneImpactBurst_08
+  - first:
+      213: 23871689642378675
+    second: StoneImpactBurst_09
+  - first:
+      213: 24371667178346232
+    second: StoneImpactBurst_10
+  - first:
+      213: 26967837116044744
+    second: StoneImpactBurst_11
+  - first:
+      213: 23474551700737509
+    second: StoneImpactBurst_12
+  - first:
+      213: 26984741923098523
+    second: StoneImpactBurst_13
+  - first:
+      213: 22757650839417889
+    second: StoneImpactBurst_14
+  - first:
+      213: 22922160914595257
+    second: StoneImpactBurst_15
+  - first:
+      213: 24095097066981641
+    second: StoneImpactBurst_16
+  - first:
+      213: 26194969277639827
+    second: StoneImpactBurst_17
+  - first:
+      213: 25703602226911780
+    second: StoneImpactBurst_18
+  - first:
+      213: 23564798409305668
+    second: StoneImpactBurst_19
+  - first:
+      213: 22928799316003749
+    second: StoneImpactBurst_20
+  - first:
+      213: 25639280760891464
+    second: StoneImpactBurst_21
+  - first:
+      213: 26853327303686925
+    second: StoneImpactBurst_22
+  - first:
+      213: 24739370408052623
+    second: StoneImpactBurst_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.347107438}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StoneImpactBurst_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef00555b354959000800000000000000
+      internalID: 25131766441640175
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2862bf19f756000800000000000000
+      internalID: 24478537954240685
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e335112f867d52000800000000000000
+      internalID: 23218963359020515
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb5c3d07f215f000800000000000000
+      internalID: 26776955634562443
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c5e20260cf5f000800000000000000
+      internalID: 26968134059738486
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24336504278256000800000000000000
+      internalID: 24349952086192932
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 363
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86341b45817151000800000000000000
+      internalID: 22924273137693830
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab98c89142b50000800000000000000
+      internalID: 22565365343893914
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_08
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d53c12a9b456000800000000000000
+      internalID: 24405486245565720
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_09
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38552dd2ccf54000800000000000000
+      internalID: 23871689642378675
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_10
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d6bff4e69556000800000000000000
+      internalID: 24371667178346232
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_11
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c895a9df1acf5f000800000000000000
+      internalID: 26967837116044744
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_12
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54d62fbfa6553000800000000000000
+      internalID: 23474551700737509
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_13
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 242
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8faed47ade5f000800000000000000
+      internalID: 26984741923098523
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b4347ef6d950000800000000000000
+      internalID: 22757650839417889
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_15
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97dcc7a956f51000800000000000000
+      internalID: 22922160914595257
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_16
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098981f55c9a55000800000000000000
+      internalID: 24095097066981641
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_17
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932cb28e2f105d000800000000000000
+      internalID: 26194969277639827
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_18
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24da2e404a515b000800000000000000
+      internalID: 25703602226911780
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_19
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ee632e0fb853000800000000000000
+      internalID: 23564798409305668
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_20
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 121
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54b5b1a9f7551000800000000000000
+      internalID: 22928799316003749
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a80c3eca165b000800000000000000
+      internalID: 25639280760891464
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_22
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3bf97af5665f000800000000000000
+      internalID: 26853327303686925
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneImpactBurst_23
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 244
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.347107438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f87238953e457000800000000000000
+      internalID: 24739370408052623
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StoneImpactBurst_00: 25131766441640175
+      StoneImpactBurst_01: 24478537954240685
+      StoneImpactBurst_02: 23218963359020515
+      StoneImpactBurst_03: 26776955634562443
+      StoneImpactBurst_04: 26968134059738486
+      StoneImpactBurst_05: 24349952086192932
+      StoneImpactBurst_06: 22924273137693830
+      StoneImpactBurst_07: 22565365343893914
+      StoneImpactBurst_08: 24405486245565720
+      StoneImpactBurst_09: 23871689642378675
+      StoneImpactBurst_10: 24371667178346232
+      StoneImpactBurst_11: 26967837116044744
+      StoneImpactBurst_12: 23474551700737509
+      StoneImpactBurst_13: 26984741923098523
+      StoneImpactBurst_14: 22757650839417889
+      StoneImpactBurst_15: 22922160914595257
+      StoneImpactBurst_16: 24095097066981641
+      StoneImpactBurst_17: 26194969277639827
+      StoneImpactBurst_18: 25703602226911780
+      StoneImpactBurst_19: 23564798409305668
+      StoneImpactBurst_20: 22928799316003749
+      StoneImpactBurst_21: 25639280760891464
+      StoneImpactBurst_22: 26853327303686925
+      StoneImpactBurst_23: 24739370408052623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

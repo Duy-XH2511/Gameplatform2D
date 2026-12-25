@@ -3,6 +3,7 @@ using UnityEngine;
 public sealed class WeaponCastState : WeaponState
 {
     private float duration;
+    private float endsAt;
     public float RemainingTime { get; private set; }
 
     public WeaponCastState(Weapon weapon, WeaponStateMachine stateMachine) : base(weapon, stateMachine) { }
@@ -15,13 +16,17 @@ public sealed class WeaponCastState : WeaponState
     public override void Enter()
     {
         RemainingTime = duration;
+        endsAt = Time.time + duration;
         weapon.PlayAnimation(weapon.CastAnimationName);
     }
 
     public override void Update()
     {
-        RemainingTime = Mathf.Max(0f, RemainingTime - Time.deltaTime);
+        weapon.UpdateSkill();
+        RemainingTime = Mathf.Max(0f, endsAt - Time.time);
         if (RemainingTime <= 0f)
             stateMachine.ChangeState(weapon.IdleState);
     }
+
+    public override void Exit() => weapon.ClearSkill();
 }

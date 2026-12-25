@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 25
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4421300922047078791, guid: cbf503b58aab36241b4bbba2a59f39f2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -154,6 +154,47 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   spellPrefab: {fileID: 8074564093235719398, guid: a834e90502448ef4aa736ef5f4992179, type: 3}
   heldLocalScale: {x: 1, y: 1, z: 1}
+  primarySkill:
+    skillName: Arcane Bolt
+    kind: 0
+    cooldown: 0.5
+    castDuration: 0.15
+    windup: 0
+    damage: 1
+    animationName: Weapon_Cast
+    projectilePrefab: {fileID: 0}
+    range: 6
+    useSkillRangeForProjectile: 1
+    radius: 1
+    forwardOffset: 1
+    effectColor: {r: 0.65, g: 0.35, b: 1, a: 1}
+    effectSprite: {fileID: 0}
+    effectPrefab: {fileID: 0}
+    effectDuration: 0.25
+    effectSize: {x: 0.8, y: 2}
+    effectRotation: -90
+    dropHeight: 4
+    fallDuration: 0.15
+  secondarySkill:
+    skillName: Arcane Strike
+    kind: 1
+    cooldown: 2.5
+    castDuration: 0.65
+    windup: 0.35
+    damage: 2
+    animationName: Weapon_Cast
+    projectilePrefab: {fileID: 0}
+    range: 4.5
+    radius: 1
+    forwardOffset: 1
+    effectColor: {r: 0.65, g: 0.35, b: 1, a: 1}
+    effectSprite: {fileID: -5451783759969854484, guid: b01342384ecef944d945f3f733d74504, type: 3}
+    effectPrefab: {fileID: 0}
+    effectDuration: 0.25
+    effectSize: {x: 1.5, y: 0.7}
+    effectRotation: -90
+    dropHeight: 4
+    fallDuration: 0.15
   idleAnimationName: Weapon_Idle
   castAnimationName: Weapon_Cast
 --- !u!95 &142792584486498866

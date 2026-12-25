@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: e6719b897eabf4d4d9d2634d06b66888
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 596ff077a716f7f4ebef9956bff27d8a
+      internalID: -977610906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_01
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79a68c6b1a4f024ca5b9db0695698b0
+      internalID: 278781671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_02
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec79171ac8e83794e8796751fcdb777a
+      internalID: 1901945027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_03
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01517e7f64beef44381de836bea02155
+      internalID: 148908306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f46f5145b0cba3b44a460491ab45fd63
+      internalID: 385121126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_05
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 500d0947c72d4b84c9c6e320df349fe2
+      internalID: 1115607996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_06
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd3d653f58196a4bbfb39b06546d6e3
+      internalID: -1302579373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_07
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c49289675e2cfa4ebd5efa4fc9bde95
+      internalID: -74803271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a242be27b414974cbfba51836f1d59c
+      internalID: -1074047076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_09
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab10b7389971aa4885d44c10a7f4353
+      internalID: -102056348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_10
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1930259bdf3f3e049a60dff0b9db1587
+      internalID: -1913177746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3ab36cb7912a649bbe83823e9b72cb
+      internalID: -633177010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19d24c39608170b458b56d059400c3ff
+      internalID: -1305102565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce0fd0e60840a454cb7314962c5ae433
+      internalID: 74144754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_14
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05456276f4379ad43ac5df200fb431e4
+      internalID: -2030749248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_15
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aae00385aefa4445a22fdb33fa179bc
+      internalID: -1866793868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8706efc5741f57144a13b2bdca43eedb
+      internalID: 1447830183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_17
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62d339b5801f9f94fb812b3f268529dc
+      internalID: -606392257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dddc178ac9b5664281ccbce8a29a4a7
+      internalID: -1656513012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17aff73bdc8e9c4dbfa2cc324c7c4dc
+      internalID: -2104004874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_20
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6115452c555cc2d499ffc7b21f868cad
+      internalID: -759875537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_21
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4c95185a1c6b064b85d51c381e90dca
+      internalID: 21880153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_22
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb47287406ac2154b876571d8bcc8ef4
+      internalID: 1290575609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b3662dbf927e024daf3daab9abad1a8
+      internalID: 1004110742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 942ad8204b85f1442b1cac9c32da9a22
+      internalID: -885701872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad808a81faab4ec40abd5081a004ae05
+      internalID: 685786351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_26
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f238bf5f6a1d9e440b914256ad4f0271
+      internalID: 531599015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_27
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c87dd0a1a086247998913f6800463f
+      internalID: -2114675727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7702bfd4dbb8724fabef861392c4931
+      internalID: 1056080670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_29
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40c735823b9884841ba4aa588c83ba7d
+      internalID: -368090070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf356b334a4becb45812294133f8f302
+      internalID: -144836575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_31
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2efdb7f5345701f49b0f0f1c0d7e50d4
+      internalID: 288917244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ba2629c31afb2d4997b6d403a6ce22e
+      internalID: -1820797261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 846b453ff23dd47449a2e7a3d87a4bf9
+      internalID: -1415864946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 516bc7b19775a504db84f139177d213e
+      internalID: -1086231040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_35
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c507eb77e794c469c1de42c1f1bc7f
+      internalID: -1076360262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_36
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0f67c0e6a5da9f4eb6f5c0b32b3e8b8
+      internalID: -279878847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_37
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811dd65211bcf5846b9ef08da5b63e6b
+      internalID: 82707485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7305874b22fc2849a9956e9e0a4466d
+      internalID: 1236151758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_39
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fa7a98c80ee28f47b42b4378a79de41
+      internalID: 1457191837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a89ec7d0fadead47a6e2881c618cf1c
+      internalID: -907072094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d644b1c39007ce64f9d959c1e9a3e796
+      internalID: -2054733811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1932b29afc57a740bc8dfbb0073605b
+      internalID: 536410657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_43
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e05ec91686ebe4db05f87d26136412
+      internalID: -1909738699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf10bd535a820642968f1ed25c49b4e
+      internalID: -1561070366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_45
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b268759682dee6469355d9b8f1bf7fb
+      internalID: -781431888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_46
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a77c3a1c75433c46a9f670832e542bb
+      internalID: -1144622087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_47
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d671db0ffeb46e649ad0a3513a080c7b
+      internalID: -1990214536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c344804e36eaed40a6dff99e0cd4a16
+      internalID: -636398208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_49
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197a8f4079f72014ba1d68c89f3710b1
+      internalID: 1822703148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_50
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeff84d11b70dbf45976378a13632c34
+      internalID: 1566708619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c09dc6c4389808429eb17f3dc565434
+      internalID: -1056707412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_52
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51809e7612dcc8d439badd18119a4e90
+      internalID: -909270378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_53
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e658eefa03e6d447b15bc17bdf1a20f
+      internalID: 498818470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_54
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ea0ccc31cb58349a1f1ce0452704c8
+      internalID: 1918472879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_55
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 574130f993ee93d4a9336fa8f556b048
+      internalID: 976504789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c39565b3e1386b246869803c2b614b62
+      internalID: -1693402162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_57
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1936af6c81ed05445b832f93aa34971a
+      internalID: 2077549838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_58
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5958c669fd5b5d40aa68b84c2442953
+      internalID: 461584694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_07_Mistfall_59
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e23f9fadd1bbff43bf3dd829e2673ab
+      internalID: -2004778992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 77c73979c2feac84fa8718a77b0c8454
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Waterfall_07_Mistfall_00: -977610906
+      Waterfall_07_Mistfall_01: 278781671
+      Waterfall_07_Mistfall_02: 1901945027
+      Waterfall_07_Mistfall_03: 148908306
+      Waterfall_07_Mistfall_04: 385121126
+      Waterfall_07_Mistfall_05: 1115607996
+      Waterfall_07_Mistfall_06: -1302579373
+      Waterfall_07_Mistfall_07: -74803271
+      Waterfall_07_Mistfall_08: -1074047076
+      Waterfall_07_Mistfall_09: -102056348
+      Waterfall_07_Mistfall_10: -1913177746
+      Waterfall_07_Mistfall_11: -633177010
+      Waterfall_07_Mistfall_12: -1305102565
+      Waterfall_07_Mistfall_13: 74144754
+      Waterfall_07_Mistfall_14: -2030749248
+      Waterfall_07_Mistfall_15: -1866793868
+      Waterfall_07_Mistfall_16: 1447830183
+      Waterfall_07_Mistfall_17: -606392257
+      Waterfall_07_Mistfall_18: -1656513012
+      Waterfall_07_Mistfall_19: -2104004874
+      Waterfall_07_Mistfall_20: -759875537
+      Waterfall_07_Mistfall_21: 21880153
+      Waterfall_07_Mistfall_22: 1290575609
+      Waterfall_07_Mistfall_23: 1004110742
+      Waterfall_07_Mistfall_24: -885701872
+      Waterfall_07_Mistfall_25: 685786351
+      Waterfall_07_Mistfall_26: 531599015
+      Waterfall_07_Mistfall_27: -2114675727
+      Waterfall_07_Mistfall_28: 1056080670
+      Waterfall_07_Mistfall_29: -368090070
+      Waterfall_07_Mistfall_30: -144836575
+      Waterfall_07_Mistfall_31: 288917244
+      Waterfall_07_Mistfall_32: -1820797261
+      Waterfall_07_Mistfall_33: -1415864946
+      Waterfall_07_Mistfall_34: -1086231040
+      Waterfall_07_Mistfall_35: -1076360262
+      Waterfall_07_Mistfall_36: -279878847
+      Waterfall_07_Mistfall_37: 82707485
+      Waterfall_07_Mistfall_38: 1236151758
+      Waterfall_07_Mistfall_39: 1457191837
+      Waterfall_07_Mistfall_40: -907072094
+      Waterfall_07_Mistfall_41: -2054733811
+      Waterfall_07_Mistfall_42: 536410657
+      Waterfall_07_Mistfall_43: -1909738699
+      Waterfall_07_Mistfall_44: -1561070366
+      Waterfall_07_Mistfall_45: -781431888
+      Waterfall_07_Mistfall_46: -1144622087
+      Waterfall_07_Mistfall_47: -1990214536
+      Waterfall_07_Mistfall_48: -636398208
+      Waterfall_07_Mistfall_49: 1822703148
+      Waterfall_07_Mistfall_50: 1566708619
+      Waterfall_07_Mistfall_51: -1056707412
+      Waterfall_07_Mistfall_52: -909270378
+      Waterfall_07_Mistfall_53: 498818470
+      Waterfall_07_Mistfall_54: 1918472879
+      Waterfall_07_Mistfall_55: 976504789
+      Waterfall_07_Mistfall_56: -1693402162
+      Waterfall_07_Mistfall_57: 2077549838
+      Waterfall_07_Mistfall_58: 461584694
+      Waterfall_07_Mistfall_59: -2004778992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

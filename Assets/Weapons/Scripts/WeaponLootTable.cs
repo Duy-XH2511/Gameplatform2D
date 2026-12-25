@@ -110,7 +110,6 @@ public sealed class WeaponLootTable : ScriptableObject
     {
         if (weapon == null || !weapon.enabled || !weapon.gameObject.activeSelf) return false;
         Collider2D pickup = weapon.GetComponent<Collider2D>();
-        SpellProjectile spell = weapon.SpellPrefab;
-        return pickup != null && pickup.enabled && spell != null && spell.enabled && spell.gameObject.activeSelf;
+        return pickup != null && pickup.enabled && weapon.HasUsableSkills;
     }
 }

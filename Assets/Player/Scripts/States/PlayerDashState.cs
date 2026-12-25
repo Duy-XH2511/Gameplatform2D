@@ -13,6 +13,9 @@ public class PlayerDashState : PlayerState
     {
         base.Enter();
 
+        if (player.EquippedWeapon != null && player.EquippedWeapon.IsMeleeCasting)
+            player.EquippedWeapon.CancelCast();
+
         Debug.Log("ENTER DASH");
 
         player.Animator.CrossFade("Player_Dash", 0.05f);

@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: 39cdea3a6a52edf48b6fe79ea85ab61e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40fdb57f6c77b84a8d7aa441803ddd1
+      internalID: -1561714202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_01
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd84bc934771f147a0625b4a439b939
+      internalID: -1708213548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_02
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 596cb830cba81294ea8290b379a362c7
+      internalID: -269882452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_03
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a669bd8e9837a7941a247bb4136739e2
+      internalID: -160393145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4986cb349b2697544bd7bf79d8fa3c5a
+      internalID: 1916509764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_05
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7b9662008f7e74f842bc49dfddedbd
+      internalID: -1951656521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_06
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbeea91c006d4b04a8cac47257e54a23
+      internalID: 781746166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_07
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66697a2fd72bcf74f9adc54df1acbe11
+      internalID: -1381732329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f88778b202daa04c857190a0b1e9d0d
+      internalID: -1188524613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_09
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4499d6d25973da64ca94c312fbae0720
+      internalID: -971651470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_10
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8ff4c46d70efa4fa3a001b4ad862cd
+      internalID: 818477147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d724328ece5280438d603389439d420
+      internalID: -1778821965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a10bf983f98054b8922f6b7d49dae3
+      internalID: -1539913394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc9884a2acb21d4f8fe29352fc6754c
+      internalID: 2032014131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_14
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac338dce3ca4594abdd09866d87a0f6
+      internalID: -52780865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_15
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 300131606eb4e744bb51eee06aaf64be
+      internalID: -1747006888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 803741cac249a2043b078b7326cde7af
+      internalID: 306230521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_17
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ba384ac52b777848bb59aac88e6365f
+      internalID: -87610317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fdbb7c9384c0e24f9c68cdfd7d6145f
+      internalID: 1774015148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c9e080d8eecb61488f78a2622327002
+      internalID: -628899636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_20
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cae45742f181574dbdea81b4587e804
+      internalID: 75980726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_21
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e983f1f53b0432e4990c6309e748f176
+      internalID: 1861242742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_22
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ee1316317c23c14da9181c9dc6fdc67
+      internalID: 1756868078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae8b2d728a4cd7d4ca150c0cb0148b36
+      internalID: 1101776541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d283183ed17ae459c379aff9505298
+      internalID: 712880261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6697bc91120b18f42b6100e0c1c87729
+      internalID: 1816363425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_26
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92f3511c9ec966446b8dc2c274e2c334
+      internalID: -1279748107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_27
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee19fc7fba0e00149afba5937af1186a
+      internalID: 2136644439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc745775d9c7324ca30664545ba1ec9
+      internalID: -1761785150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_29
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12a346a8c905822458bf15c1eed1a490
+      internalID: -1006205578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef0b702d27d36f4a8887e4f66caebfc
+      internalID: 2025773389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_31
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2acd8294c7efb214e8d81e0ab5f024f3
+      internalID: 1914848091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b2aac70fbd137488561eebaf25af09
+      internalID: -1973384988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8956ff3ff3fbb2a479b5335219f6f767
+      internalID: -1408189235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd2713797167aa49b440c751b634a3f
+      internalID: 508167303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_35
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5362466b21751644eaad756acae5afd9
+      internalID: -397887751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_36
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ac0998c18db1343bd09b4e2ee35ba5
+      internalID: 2113847052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_37
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 656f6cfe062303840b7d169d05ee58d9
+      internalID: -549583666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b8a1acd2ae6b047ae4cbfcab3ff1dc
+      internalID: 825224890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_39
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 834597dc594b5874cb01d903b9b16f7f
+      internalID: -634251062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14cddf2e7ab91df45921ebbc8ceec85d
+      internalID: 1457636035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d62adf754e9fed34a9c940469bd63b07
+      internalID: 985676750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f47e552e26dc84097a1d9e4f3dea2e
+      internalID: 1910565936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_43
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0c154552ff3234ba743b8d1b5f34b7
+      internalID: -1060075558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c702f0c15d51f864388ef02a4a2510db
+      internalID: 651633578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_45
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdd3e23145b870d43b73b0da6413a81f
+      internalID: 2035329802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_46
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d0f255cbc2d6f45844cc653c049825
+      internalID: -1711052949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_47
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8a47fc3f2467c4eb336aeaf2b24560
+      internalID: 1276223709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a923ce020f926d9448e95e9407897b18
+      internalID: -870220970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_49
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152786051f633fa4187bb1988c087c41
+      internalID: 1533263761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_50
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f422148aaf3ff7a4d9f49d2277df1464
+      internalID: 2144593583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b94731ec66ec859429b3cc71dfecc353
+      internalID: 1464177398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_52
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84af2b57b83738447a92e830d7a0c6af
+      internalID: 1041013277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_53
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5209b11c3ae5a1646917a826e7115f8d
+      internalID: -1650969950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_54
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d4fd3a0afa3b6945ace284f7ab343ef
+      internalID: 2090220193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_55
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e1f35b30a7858428d45f86a159cc10
+      internalID: 1486588927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fcd4d64c3751c344a211aeda8ae2c0b
+      internalID: -820757179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_57
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ae29547efd077448ea3e3125663b63
+      internalID: -1393038930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_58
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08aef3fdf3886d74a8f597bfd04fbef9
+      internalID: -2133213720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_05_ShortRapids_59
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3130d87306e7b14e812cf2c6b0c7dc9
+      internalID: 1095220250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 36d4a402b5e555a4ca6bbdcad89508a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Waterfall_05_ShortRapids_00: -1561714202
+      Waterfall_05_ShortRapids_01: -1708213548
+      Waterfall_05_ShortRapids_02: -269882452
+      Waterfall_05_ShortRapids_03: -160393145
+      Waterfall_05_ShortRapids_04: 1916509764
+      Waterfall_05_ShortRapids_05: -1951656521
+      Waterfall_05_ShortRapids_06: 781746166
+      Waterfall_05_ShortRapids_07: -1381732329
+      Waterfall_05_ShortRapids_08: -1188524613
+      Waterfall_05_ShortRapids_09: -971651470
+      Waterfall_05_ShortRapids_10: 818477147
+      Waterfall_05_ShortRapids_11: -1778821965
+      Waterfall_05_ShortRapids_12: -1539913394
+      Waterfall_05_ShortRapids_13: 2032014131
+      Waterfall_05_ShortRapids_14: -52780865
+      Waterfall_05_ShortRapids_15: -1747006888
+      Waterfall_05_ShortRapids_16: 306230521
+      Waterfall_05_ShortRapids_17: -87610317
+      Waterfall_05_ShortRapids_18: 1774015148
+      Waterfall_05_ShortRapids_19: -628899636
+      Waterfall_05_ShortRapids_20: 75980726
+      Waterfall_05_ShortRapids_21: 1861242742
+      Waterfall_05_ShortRapids_22: 1756868078
+      Waterfall_05_ShortRapids_23: 1101776541
+      Waterfall_05_ShortRapids_24: 712880261
+      Waterfall_05_ShortRapids_25: 1816363425
+      Waterfall_05_ShortRapids_26: -1279748107
+      Waterfall_05_ShortRapids_27: 2136644439
+      Waterfall_05_ShortRapids_28: -1761785150
+      Waterfall_05_ShortRapids_29: -1006205578
+      Waterfall_05_ShortRapids_30: 2025773389
+      Waterfall_05_ShortRapids_31: 1914848091
+      Waterfall_05_ShortRapids_32: -1973384988
+      Waterfall_05_ShortRapids_33: -1408189235
+      Waterfall_05_ShortRapids_34: 508167303
+      Waterfall_05_ShortRapids_35: -397887751
+      Waterfall_05_ShortRapids_36: 2113847052
+      Waterfall_05_ShortRapids_37: -549583666
+      Waterfall_05_ShortRapids_38: 825224890
+      Waterfall_05_ShortRapids_39: -634251062
+      Waterfall_05_ShortRapids_40: 1457636035
+      Waterfall_05_ShortRapids_41: 985676750
+      Waterfall_05_ShortRapids_42: 1910565936
+      Waterfall_05_ShortRapids_43: -1060075558
+      Waterfall_05_ShortRapids_44: 651633578
+      Waterfall_05_ShortRapids_45: 2035329802
+      Waterfall_05_ShortRapids_46: -1711052949
+      Waterfall_05_ShortRapids_47: 1276223709
+      Waterfall_05_ShortRapids_48: -870220970
+      Waterfall_05_ShortRapids_49: 1533263761
+      Waterfall_05_ShortRapids_50: 2144593583
+      Waterfall_05_ShortRapids_51: 1464177398
+      Waterfall_05_ShortRapids_52: 1041013277
+      Waterfall_05_ShortRapids_53: -1650969950
+      Waterfall_05_ShortRapids_54: 2090220193
+      Waterfall_05_ShortRapids_55: 1486588927
+      Waterfall_05_ShortRapids_56: -820757179
+      Waterfall_05_ShortRapids_57: -1393038930
+      Waterfall_05_ShortRapids_58: -2133213720
+      Waterfall_05_ShortRapids_59: 1095220250
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

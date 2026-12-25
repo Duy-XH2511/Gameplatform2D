@@ -1,5 +1,7 @@
 # Tóm tắt dự án để AI tiếp tục lập trình
 
+> Bản chơi chính bắt đầu ở `Menu`, đi qua `Assets/_Scenes/New map.unity` rồi tới `BossArena`. Chạm Finish Sign để vào đấu trường, hạ Demon Slime để thắng. Xem `docs/playable-forest-map.md` để chạy và kiểm tra game. Nội dung bên dưới là ghi chép ban đầu, có nhiều thông tin đã cũ.
+
 ## Tổng quan
 
 - Dự án game platformer 2D bằng Unity **6000.3.24f1**, dùng Universal Render Pipeline 2D, Input System, Physics 2D và Tilemap.

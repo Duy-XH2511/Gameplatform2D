@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: b36b90a9d6ca0e648a42be10685dfded
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d63f057fad2d50b4098117b888668697
+      internalID: 1178906995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_01
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9db288aa84dc7645955bd8f7aa9a77c
+      internalID: 901514328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_02
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b53fa400657cbaa4ea1bf8d39e05dc5b
+      internalID: 425866678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_03
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71edfc361488d614caf2ca8f41bf8b25
+      internalID: -1072534558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20ece9526d59db847bf42220dd8ac4e8
+      internalID: -346660942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_05
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e94c2bc5d0234499fd4e7daa822ff5
+      internalID: -1516694123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_06
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a658f30b5b807c74ebbd1353728b7f47
+      internalID: 1693436790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_07
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c51173742364594b97a2493e6cd20ea
+      internalID: 1642412897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b4fcf7bea5d580458297957fd4cd666
+      internalID: -1460212289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_09
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9297279ea4f61fb4c93090ad9f2edb84
+      internalID: -39842950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_10
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025505a5dd0f3244a8f6c5b27ab09af8
+      internalID: 453484304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e06657f0058ffc841adac643212a64ce
+      internalID: 977547089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c3e176e48886e145805f0ea5bdaf3a4
+      internalID: 2036632146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a9248faa7a91f47afce650d5374831
+      internalID: 1996802519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_14
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8707f5afb56b7ec42b86d4299e0e800f
+      internalID: 1551049272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_15
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdf05569f79ce1f41b1640a05c67cd20
+      internalID: -378277652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c254a977c192474469a9059b47e56034
+      internalID: 1819787466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_17
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d808ab6a706f834aaa0f809df89e8ff
+      internalID: -2020847712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fd00dc07ae13fb4091dc7a8a2e97179
+      internalID: -308968671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051c2eb9ecc0dd148a138fed47439e39
+      internalID: -694547102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_20
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9944912f0bab4c949ae0b98bec7c8ad3
+      internalID: -774222922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_21
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08099755e34072c498610530f00ff7bb
+      internalID: -493132052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_22
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6859dbe24421e1c4c86c82d7fd9bdc53
+      internalID: -225561623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c865078586248d54abd947452c03e097
+      internalID: -1552333308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e37982469b1c3e54d9293eb1db9e297c
+      internalID: 1389026827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a4fd1b46c488041b28919c99236044
+      internalID: 1492147054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_26
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809c0c3aea834b8409243112fb153347
+      internalID: -1426254151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_27
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e6be746ba366f449b8096025d530bf
+      internalID: 14092206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e35c780e25a773f4c876279e19005850
+      internalID: -1311436071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_29
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15dd3c9b62fdf81418aca894cbe82720
+      internalID: 1507836378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d878c3e3e523c34285aeeeb8546592d
+      internalID: -1091624732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_31
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fdca66f231bd4d42a3d2595fb71a790
+      internalID: -739836636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08b537a0d936f7745b3162b8ed56f601
+      internalID: 1690218242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33c444c9ba881941ae58cf6720832bb
+      internalID: 785567812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891b3eaa7ad28ab478c678a3bc518045
+      internalID: 299043663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_35
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f428c9a97a944744b5daa32833f1d3d
+      internalID: -289293541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_36
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84edf0a7ec255b45a6e905c7f3eb3d9
+      internalID: -1408376194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_37
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2c961e88a2b5449866e4ca008eb18e
+      internalID: -2041053778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64392706e02b6940a17532025098cbf
+      internalID: 494023298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_39
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19da09d779dfead479477a470be86711
+      internalID: 1656181601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b894cf12a9ea5b04a9bba753a9a90692
+      internalID: 1139565717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354ec56e8da2ce9408a65ab2c9a786b8
+      internalID: 729362011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991b727ad9a267243b3c74505df890df
+      internalID: 276779674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_43
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97e9f52f11733e489ced8f87c67a602
+      internalID: 178572147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71ebc9fde6f4b894fa8e521bb13c93af
+      internalID: -1331023539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_45
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b663ca38a7c27c2468895f0b2735ca70
+      internalID: -2143066279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_46
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e243725b837e734fae3db2ca364443a
+      internalID: 983080553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_47
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78fde47a82d803c41b05bf184bfa9291
+      internalID: 200122394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d335c780e75276498dedeb147d10bfa
+      internalID: 306174990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_49
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6247ff16edc1c9449d1cca01764ec9a
+      internalID: -244248065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_50
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 543f75504d464ad42ad12b16a8169a3c
+      internalID: 1184479325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 926f85df66793324cb84228801b0772d
+      internalID: -2090384129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_52
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e03ac9f9c6778c4388b704dea46709b
+      internalID: -547256528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_53
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67863ba55dd0b8d46b39e83486783213
+      internalID: -2046840915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_54
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61a78ad4eee6d34d9ad24e1132bcd70
+      internalID: -1938572326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_55
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05c592afb677b4c45b59badd7a7ebba2
+      internalID: -981261275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2217db87423f82b4dbcbb6774b895a9b
+      internalID: -1749508021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_57
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36466bea59161d54f8edd595b300b307
+      internalID: -837766758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_58
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 372c8eb2323b61340b568da24fd29529
+      internalID: -623180624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_02_HighRibbon_59
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82b84b7228070444ba916c6bb5ea176
+      internalID: -428370357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 00f512d95a70d1f4285feda05c503a82
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Waterfall_02_HighRibbon_00: 1178906995
+      Waterfall_02_HighRibbon_01: 901514328
+      Waterfall_02_HighRibbon_02: 425866678
+      Waterfall_02_HighRibbon_03: -1072534558
+      Waterfall_02_HighRibbon_04: -346660942
+      Waterfall_02_HighRibbon_05: -1516694123
+      Waterfall_02_HighRibbon_06: 1693436790
+      Waterfall_02_HighRibbon_07: 1642412897
+      Waterfall_02_HighRibbon_08: -1460212289
+      Waterfall_02_HighRibbon_09: -39842950
+      Waterfall_02_HighRibbon_10: 453484304
+      Waterfall_02_HighRibbon_11: 977547089
+      Waterfall_02_HighRibbon_12: 2036632146
+      Waterfall_02_HighRibbon_13: 1996802519
+      Waterfall_02_HighRibbon_14: 1551049272
+      Waterfall_02_HighRibbon_15: -378277652
+      Waterfall_02_HighRibbon_16: 1819787466
+      Waterfall_02_HighRibbon_17: -2020847712
+      Waterfall_02_HighRibbon_18: -308968671
+      Waterfall_02_HighRibbon_19: -694547102
+      Waterfall_02_HighRibbon_20: -774222922
+      Waterfall_02_HighRibbon_21: -493132052
+      Waterfall_02_HighRibbon_22: -225561623
+      Waterfall_02_HighRibbon_23: -1552333308
+      Waterfall_02_HighRibbon_24: 1389026827
+      Waterfall_02_HighRibbon_25: 1492147054
+      Waterfall_02_HighRibbon_26: -1426254151
+      Waterfall_02_HighRibbon_27: 14092206
+      Waterfall_02_HighRibbon_28: -1311436071
+      Waterfall_02_HighRibbon_29: 1507836378
+      Waterfall_02_HighRibbon_30: -1091624732
+      Waterfall_02_HighRibbon_31: -739836636
+      Waterfall_02_HighRibbon_32: 1690218242
+      Waterfall_02_HighRibbon_33: 785567812
+      Waterfall_02_HighRibbon_34: 299043663
+      Waterfall_02_HighRibbon_35: -289293541
+      Waterfall_02_HighRibbon_36: -1408376194
+      Waterfall_02_HighRibbon_37: -2041053778
+      Waterfall_02_HighRibbon_38: 494023298
+      Waterfall_02_HighRibbon_39: 1656181601
+      Waterfall_02_HighRibbon_40: 1139565717
+      Waterfall_02_HighRibbon_41: 729362011
+      Waterfall_02_HighRibbon_42: 276779674
+      Waterfall_02_HighRibbon_43: 178572147
+      Waterfall_02_HighRibbon_44: -1331023539
+      Waterfall_02_HighRibbon_45: -2143066279
+      Waterfall_02_HighRibbon_46: 983080553
+      Waterfall_02_HighRibbon_47: 200122394
+      Waterfall_02_HighRibbon_48: 306174990
+      Waterfall_02_HighRibbon_49: -244248065
+      Waterfall_02_HighRibbon_50: 1184479325
+      Waterfall_02_HighRibbon_51: -2090384129
+      Waterfall_02_HighRibbon_52: -547256528
+      Waterfall_02_HighRibbon_53: -2046840915
+      Waterfall_02_HighRibbon_54: -1938572326
+      Waterfall_02_HighRibbon_55: -981261275
+      Waterfall_02_HighRibbon_56: -1749508021
+      Waterfall_02_HighRibbon_57: -837766758
+      Waterfall_02_HighRibbon_58: -623180624
+      Waterfall_02_HighRibbon_59: -428370357
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

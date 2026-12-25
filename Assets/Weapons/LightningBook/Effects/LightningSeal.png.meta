@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: 7a7c2283900a5b778ac3f854d50ccff7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 23539525828025852
+    second: LightningSeal_00
+  - first:
+      213: 24868999319465622
+    second: LightningSeal_01
+  - first:
+      213: 24806146536464455
+    second: LightningSeal_02
+  - first:
+      213: 23470940752807538
+    second: LightningSeal_03
+  - first:
+      213: 26007404660689654
+    second: LightningSeal_04
+  - first:
+      213: 25404712758537153
+    second: LightningSeal_05
+  - first:
+      213: 25412645067010551
+    second: LightningSeal_06
+  - first:
+      213: 23519223282149312
+    second: LightningSeal_07
+  - first:
+      213: 25593641951667611
+    second: LightningSeal_08
+  - first:
+      213: 23605647249989017
+    second: LightningSeal_09
+  - first:
+      213: 24538720943487791
+    second: LightningSeal_10
+  - first:
+      213: 25823726949236744
+    second: LightningSeal_11
+  - first:
+      213: 24037886950068704
+    second: LightningSeal_12
+  - first:
+      213: 24481840487627628
+    second: LightningSeal_13
+  - first:
+      213: 26086344464860929
+    second: LightningSeal_14
+  - first:
+      213: 23659304450912975
+    second: LightningSeal_15
+  - first:
+      213: 26953604092920090
+    second: LightningSeal_16
+  - first:
+      213: 26103579795942385
+    second: LightningSeal_17
+  - first:
+      213: 25947208650097277
+    second: LightningSeal_18
+  - first:
+      213: 23402250337075427
+    second: LightningSeal_19
+  - first:
+      213: 23460738067826379
+    second: LightningSeal_20
+  - first:
+      213: 22958044054142328
+    second: LightningSeal_21
+  - first:
+      213: 25981388571046814
+    second: LightningSeal_22
+  - first:
+      213: 24403810595978636
+    second: LightningSeal_23
+  - first:
+      213: 26685890155893847
+    second: LightningSeal_24
+  - first:
+      213: 25996667147311274
+    second: LightningSeal_25
+  - first:
+      213: 24396573283622958
+    second: LightningSeal_26
+  - first:
+      213: 24285674994944853
+    second: LightningSeal_27
+  - first:
+      213: 26115015030203528
+    second: LightningSeal_28
+  - first:
+      213: 25187235913138841
+    second: LightningSeal_29
+  - first:
+      213: 23822340133810586
+    second: LightningSeal_30
+  - first:
+      213: 23004500465040783
+    second: LightningSeal_31
+  - first:
+      213: 26394302262381038
+    second: LightningSeal_32
+  - first:
+      213: 25830538994503615
+    second: LightningSeal_33
+  - first:
+      213: 26632526860612612
+    second: LightningSeal_34
+  - first:
+      213: 25085684498912085
+    second: LightningSeal_35
+  - first:
+      213: 25377911019604026
+    second: LightningSeal_36
+  - first:
+      213: 25089323406575136
+    second: LightningSeal_37
+  - first:
+      213: 26505048385574166
+    second: LightningSeal_38
+  - first:
+      213: 22908279239494656
+    second: LightningSeal_39
+  - first:
+      213: 24902184641698872
+    second: LightningSeal_40
+  - first:
+      213: 24836809236044719
+    second: LightningSeal_41
+  - first:
+      213: 22898705202243954
+    second: LightningSeal_42
+  - first:
+      213: 23310545976969102
+    second: LightningSeal_43
+  - first:
+      213: 24041654955804139
+    second: LightningSeal_44
+  - first:
+      213: 23462821596996036
+    second: LightningSeal_45
+  - first:
+      213: 23134019152373773
+    second: LightningSeal_46
+  - first:
+      213: 23749427824233297
+    second: LightningSeal_47
+  - first:
+      213: 26732698092504148
+    second: LightningSeal_48
+  - first:
+      213: 23994294477638258
+    second: LightningSeal_49
+  - first:
+      213: 25572677386995461
+    second: LightningSeal_50
+  - first:
+      213: 22574317260828308
+    second: LightningSeal_51
+  - first:
+      213: 22591702593390870
+    second: LightningSeal_52
+  - first:
+      213: 24719169761206362
+    second: LightningSeal_53
+  - first:
+      213: 24198388349378588
+    second: LightningSeal_54
+  - first:
+      213: 26092714091016279
+    second: LightningSeal_55
+  - first:
+      213: 22865473661877034
+    second: LightningSeal_56
+  - first:
+      213: 22893672808833300
+    second: LightningSeal_57
+  - first:
+      213: 24313750480425138
+    second: LightningSeal_58
+  - first:
+      213: 24215999823921637
+    second: LightningSeal_59
+  - first:
+      213: 23421271058405457
+    second: LightningSeal_60
+  - first:
+      213: 24089582244854132
+    second: LightningSeal_61
+  - first:
+      213: 24637892072879300
+    second: LightningSeal_62
+  - first:
+      213: 24998498627890237
+    second: LightningSeal_63
+  - first:
+      213: 24863721293813615
+    second: LightningSeal_64
+  - first:
+      213: 23766322012685131
+    second: LightningSeal_65
+  - first:
+      213: 23347646006106562
+    second: LightningSeal_66
+  - first:
+      213: 24074856760274416
+    second: LightningSeal_67
+  - first:
+      213: 23319124375427512
+    second: LightningSeal_68
+  - first:
+      213: 26193024633931680
+    second: LightningSeal_69
+  - first:
+      213: 24771077334652320
+    second: LightningSeal_70
+  - first:
+      213: 26011125631195765
+    second: LightningSeal_71
+  - first:
+      213: 26535177805450426
+    second: LightningSeal_72
+  - first:
+      213: 25458856504065097
+    second: LightningSeal_73
+  - first:
+      213: 26368297071560613
+    second: LightningSeal_74
+  - first:
+      213: 26326933230477091
+    second: LightningSeal_75
+  - first:
+      213: 24503392883483828
+    second: LightningSeal_76
+  - first:
+      213: 23486830786735409
+    second: LightningSeal_77
+  - first:
+      213: 25398828645940100
+    second: LightningSeal_78
+  - first:
+      213: 25964405623629096
+    second: LightningSeal_79
+  - first:
+      213: 25842474637569172
+    second: LightningSeal_80
+  - first:
+      213: 23763847763603190
+    second: LightningSeal_81
+  - first:
+      213: 23386294006260361
+    second: LightningSeal_82
+  - first:
+      213: 23963238190927459
+    second: LightningSeal_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.095238095}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightningSeal_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1d29f312a153000800000000000000
+      internalID: 23539525828025852
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_01
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962e5b1e395a58000800000000000000
+      internalID: 24868999319465622
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_02
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47608d100f2158000800000000000000
+      internalID: 24806146536464455
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_03
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72861d3eb26253000800000000000000
+      internalID: 23470940752807538
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_04
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68a54c498655c000800000000000000
+      internalID: 26007404660689654
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_05
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1eb979f73415a000800000000000000
+      internalID: 25404712758537153
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_06
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3696
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b10582aa485a000800000000000000
+      internalID: 25412645067010551
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02720e59b8e53000800000000000000
+      internalID: 23519223282149312
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_08
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba5092148ed5a000800000000000000
+      internalID: 25593641951667611
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_09
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995d070b36dd53000800000000000000
+      internalID: 23605647249989017
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_10
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3b1431d62d57000800000000000000
+      internalID: 24538720943487791
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080096f78abe5b000800000000000000
+      internalID: 25823726949236744
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_12
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e051cfb0546655000800000000000000
+      internalID: 24037886950068704
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_13
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3360
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7bb6ad1afa56000800000000000000
+      internalID: 24481840487627628
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0107515f64ad5c000800000000000000
+      internalID: 26086344464860929
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_15
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff26d15030e54000800000000000000
+      internalID: 23659304450912975
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_16
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0160fd28c25f000800000000000000
+      internalID: 26953604092920090
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_17
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16b1a4911bd5c000800000000000000
+      internalID: 26103579795942385
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_18
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d82804ad92e5c000800000000000000
+      internalID: 25947208650097277
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_19
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3404902392453000800000000000000
+      internalID: 23402250337075427
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_20
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3024
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb86b3be6a5953000800000000000000
+      internalID: 23460738067826379
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bd952c389051000800000000000000
+      internalID: 22958044054142328
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_22
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e738c6cef4d5c000800000000000000
+      internalID: 25981388571046814
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_23
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3dbded22b356000800000000000000
+      internalID: 24403810595978636
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_24
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d441fbacce5e000800000000000000
+      internalID: 26685890155893847
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_25
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad8a8bed45b5c000800000000000000
+      internalID: 25996667147311274
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_26
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea04edc8dac56000800000000000000
+      internalID: 24396573283622958
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_27
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2688
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554b3457b14756000800000000000000
+      internalID: 24285674994944853
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e42dc277c75c000800000000000000
+      internalID: 26115015030203528
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_29
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99027a59a87b59000800000000000000
+      internalID: 25187235913138841
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_30
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af164c94aa254000800000000000000
+      internalID: 23822340133810586
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_31
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3d74a678ba51000800000000000000
+      internalID: 23004500465040783
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_32
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8971627ac55d000800000000000000
+      internalID: 26394302262381038
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_33
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcf1f05bdc45b000800000000000000
+      internalID: 25830538994503615
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_34
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2352
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0474ff5e249e5e000800000000000000
+      internalID: 26632526860612612
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555381114c1f59000800000000000000
+      internalID: 25085684498912085
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_36
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a08775b13295a000800000000000000
+      internalID: 25377911019604026
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_37
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c64d519b2259000800000000000000
+      internalID: 25089323406575136
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_38
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d5c679332a5e000800000000000000
+      internalID: 26505048385574166
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_39
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004c7c66f56251000800000000000000
+      internalID: 22908279239494656
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_40
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381cb3ad677858000800000000000000
+      internalID: 24902184641698872
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_41
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2016
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5bde47f23c58000800000000000000
+      internalID: 24836809236044719
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72696545405a51000800000000000000
+      internalID: 22898705202243954
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e477a6cd1d052000800000000000000
+      internalID: 23310545976969102
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_44
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0574ffc16955000800000000000000
+      internalID: 24041654955804139
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_45
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a1b7da4f5b53000800000000000000
+      internalID: 23462821596996036
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_46
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de8cd91443052000800000000000000
+      internalID: 23134019152373773
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_47
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510b1591fa5f54000800000000000000
+      internalID: 23749427824233297
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_48
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1680
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5404b14d3ff95e000800000000000000
+      internalID: 26732698092504148
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72caf906af3e55000800000000000000
+      internalID: 23994294477638258
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_50
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05879bef36da5a000800000000000000
+      internalID: 25572677386995461
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_51
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ee60d1383350000800000000000000
+      internalID: 22574317260828308
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_52
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1649f3a7084350000800000000000000
+      internalID: 22591702593390870
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_53
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a60c234f4d157000800000000000000
+      internalID: 24719169761206362
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_54
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca0b3554ef855000800000000000000
+      internalID: 24198388349378588
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_55
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1344
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f09e6a2fb35c000800000000000000
+      internalID: 26092714091016279
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abb3cf3063c51000800000000000000
+      internalID: 22865473661877034
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_57
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e15f93ac5551000800000000000000
+      internalID: 22893672808833300
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_58
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2108b2c3a6156000800000000000000
+      internalID: 24313750480425138
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_59
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c162d3520856000800000000000000
+      internalID: 24215999823921637
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_60
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d89f9d853553000800000000000000
+      internalID: 23421271058405457
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_61
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f97df0589555000800000000000000
+      internalID: 24089582244854132
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_62
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1008
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b40445088857000800000000000000
+      internalID: 24637892072879300
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2ca28600d058000800000000000000
+      internalID: 24998498627890237
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_64
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f17833b6c5558000800000000000000
+      internalID: 24863721293813615
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_65
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b032f0d586f54000800000000000000
+      internalID: 23766322012685131
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_66
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21989728ff252000800000000000000
+      internalID: 23347646006106562
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_67
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ed3665f48755000800000000000000
+      internalID: 24074856760274416
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_68
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d9debc9ed852000800000000000000
+      internalID: 23319124375427512
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_69
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 672
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a007e6c86a0e5d000800000000000000
+      internalID: 26193024633931680
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0553ce1290158000800000000000000
+      internalID: 24771077334652320
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_71
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759a741ffb685c000800000000000000
+      internalID: 26011125631195765
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_72
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4c25879a455e000800000000000000
+      internalID: 26535177805450426
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_73
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fc4ff2b1725a000800000000000000
+      internalID: 25458856504065097
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_74
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5474894d3ad5d000800000000000000
+      internalID: 26368297071560613
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_75
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235f3acf34885d000800000000000000
+      internalID: 26326933230477091
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_76
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 336
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a49cbcb40d57000800000000000000
+      internalID: 24503392883483828
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316df1ed257153000800000000000000
+      internalID: 23486830786735409
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_78
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fb269f193c5a000800000000000000
+      internalID: 25398828645940100
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_79
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282500467d3e5c000800000000000000
+      internalID: 25964405623629096
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_80
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ace30098cf5b000800000000000000
+      internalID: 25842474637569172
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_81
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62e72f8176d54000800000000000000
+      internalID: 23763847763603190
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_82
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8922dbe2b51553000800000000000000
+      internalID: 23386294006260361
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSeal_83
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 240
+        height: 336
+      alignment: 9
+      pivot: {x: 0.5, y: 0.095238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ce092c702255000800000000000000
+      internalID: 23963238190927459
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LightningSeal_00: 23539525828025852
+      LightningSeal_01: 24868999319465622
+      LightningSeal_02: 24806146536464455
+      LightningSeal_03: 23470940752807538
+      LightningSeal_04: 26007404660689654
+      LightningSeal_05: 25404712758537153
+      LightningSeal_06: 25412645067010551
+      LightningSeal_07: 23519223282149312
+      LightningSeal_08: 25593641951667611
+      LightningSeal_09: 23605647249989017
+      LightningSeal_10: 24538720943487791
+      LightningSeal_11: 25823726949236744
+      LightningSeal_12: 24037886950068704
+      LightningSeal_13: 24481840487627628
+      LightningSeal_14: 26086344464860929
+      LightningSeal_15: 23659304450912975
+      LightningSeal_16: 26953604092920090
+      LightningSeal_17: 26103579795942385
+      LightningSeal_18: 25947208650097277
+      LightningSeal_19: 23402250337075427
+      LightningSeal_20: 23460738067826379
+      LightningSeal_21: 22958044054142328
+      LightningSeal_22: 25981388571046814
+      LightningSeal_23: 24403810595978636
+      LightningSeal_24: 26685890155893847
+      LightningSeal_25: 25996667147311274
+      LightningSeal_26: 24396573283622958
+      LightningSeal_27: 24285674994944853
+      LightningSeal_28: 26115015030203528
+      LightningSeal_29: 25187235913138841
+      LightningSeal_30: 23822340133810586
+      LightningSeal_31: 23004500465040783
+      LightningSeal_32: 26394302262381038
+      LightningSeal_33: 25830538994503615
+      LightningSeal_34: 26632526860612612
+      LightningSeal_35: 25085684498912085
+      LightningSeal_36: 25377911019604026
+      LightningSeal_37: 25089323406575136
+      LightningSeal_38: 26505048385574166
+      LightningSeal_39: 22908279239494656
+      LightningSeal_40: 24902184641698872
+      LightningSeal_41: 24836809236044719
+      LightningSeal_42: 22898705202243954
+      LightningSeal_43: 23310545976969102
+      LightningSeal_44: 24041654955804139
+      LightningSeal_45: 23462821596996036
+      LightningSeal_46: 23134019152373773
+      LightningSeal_47: 23749427824233297
+      LightningSeal_48: 26732698092504148
+      LightningSeal_49: 23994294477638258
+      LightningSeal_50: 25572677386995461
+      LightningSeal_51: 22574317260828308
+      LightningSeal_52: 22591702593390870
+      LightningSeal_53: 24719169761206362
+      LightningSeal_54: 24198388349378588
+      LightningSeal_55: 26092714091016279
+      LightningSeal_56: 22865473661877034
+      LightningSeal_57: 22893672808833300
+      LightningSeal_58: 24313750480425138
+      LightningSeal_59: 24215999823921637
+      LightningSeal_60: 23421271058405457
+      LightningSeal_61: 24089582244854132
+      LightningSeal_62: 24637892072879300
+      LightningSeal_63: 24998498627890237
+      LightningSeal_64: 24863721293813615
+      LightningSeal_65: 23766322012685131
+      LightningSeal_66: 23347646006106562
+      LightningSeal_67: 24074856760274416
+      LightningSeal_68: 23319124375427512
+      LightningSeal_69: 26193024633931680
+      LightningSeal_70: 24771077334652320
+      LightningSeal_71: 26011125631195765
+      LightningSeal_72: 26535177805450426
+      LightningSeal_73: 25458856504065097
+      LightningSeal_74: 26368297071560613
+      LightningSeal_75: 26326933230477091
+      LightningSeal_76: 24503392883483828
+      LightningSeal_77: 23486830786735409
+      LightningSeal_78: 25398828645940100
+      LightningSeal_79: 25964405623629096
+      LightningSeal_80: 25842474637569172
+      LightningSeal_81: 23763847763603190
+      LightningSeal_82: 23386294006260361
+      LightningSeal_83: 23963238190927459
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

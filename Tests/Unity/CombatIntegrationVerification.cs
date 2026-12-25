@@ -28,32 +28,101 @@ public static class CombatIntegrationVerification
             {
                 Application.runInBackground = true;
                 EditorApplication.isPaused = false;
+                // Headless import/compilation stalls must not skip timing assertions in one long frame.
+                Time.captureDeltaTime = 1f / 60f;
                 started = EditorApplication.timeSinceStartup;
                 EditorApplication.update += PumpPlayerLoop;
-                new GameObject("VerificationDriver").AddComponent<CombatVerificationDriver>().Run(Verify(), Finish);
+                new GameObject("VerificationDriver").AddComponent<CombatVerificationDriver>().Run(
+                    SessionState.GetBool(Pending + ".StoneBookOnly", false) ? WeaponSkillsVerification.VerifyStoneBook(Check) :
+                    SessionState.GetBool(Pending + ".LightningOnly", false) ? WeaponSkillsVerification.VerifyLightningColumn(Check) :
+                    SessionState.GetBool(Pending + ".SkillsOnly", false) ? WeaponSkillsVerification.Verify(Check) :
+                    SessionState.GetBool(Pending + ".MeleeOnly", false) ? MeleeWeaponVerification.Verify(Check) : Verify(), Finish);
             }
         };
     }
 
     public static void Run()
     {
+        SessionState.SetBool(Pending + ".MeleeOnly", false);
+        PlayerAnimationVerification.Verify(Check);
         CombatAssetGenerator.CreateAssets();
         WeaponChestVerification.VerifySampleScene(Check);
+        RunRuntime();
+    }
+
+    public static void RunRuntime()
+    {
+        SessionState.SetBool(Pending + ".LightningOnly", false);
+        SessionState.SetBool(Pending + ".SkillsOnly", false);
+        SessionState.SetBool(Pending + ".MeleeOnly", false);
+        CombatAssetGenerator.CreateAssets();
+        MeleeWeaponVerification.VerifyScene(Check);
         WeaponChestVerification.PrepareReloadScene();
+        StartPlayMode();
+    }
+
+    public static void RunLightning()
+    {
+        SessionState.SetBool(Pending + ".SkillsOnly", false);
+        SessionState.SetBool(Pending + ".LightningOnly", true);
+        CombatAssetGenerator.CreateAssets();
+        StartPlayMode();
+    }
+
+    public static void RunSkills()
+    {
+        SessionState.SetBool(Pending + ".LightningOnly", false);
+        SessionState.SetBool(Pending + ".SkillsOnly", true);
+        CombatAssetGenerator.CreateAssets();
+        if (AssetDatabase.LoadAssetAtPath<AnimatorController>("Assets/TestPlayer.controller") == null)
+        {
+            AnimatorController controller = AnimatorController.CreateAnimatorControllerAtPath("Assets/TestPlayer.controller");
+            foreach (string name in new[] { "Player_Idle", "Player_Walk", "Player_Jump", "Player_Dash" })
+                controller.layers[0].stateMachine.AddState(name);
+        }
+        StartPlayMode();
+    }
+
+    public static void RunStoneBook()
+    {
+        SessionState.SetBool(Pending + ".StoneBookOnly", true);
+        StartPlayMode();
+    }
+
+    private static void StartPlayMode()
+    {
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         PlayerSettings.runInBackground = true;
         Application.runInBackground = true;
         Type console = typeof(EditorWindow).Assembly.GetType("UnityEditor.ConsoleWindow");
         console.GetMethod("SetConsoleErrorPause", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic).Invoke(null, new object[] { false });
         SessionState.SetBool(Pending, true);
-        EditorApplication.isPlaying = true;
+        // Let Unity finish startup indexing before Play Mode reloads the domain.
+        EditorApplication.delayCall += () => EditorApplication.isPlaying = true;
+    }
+
+    public static void RunMelee()
+    {
+        SessionState.SetBool(Pending + ".LightningOnly", false);
+        SessionState.SetBool(Pending + ".SkillsOnly", false);
+        CombatAssetGenerator.CreateAssets();
+        MeleeWeaponVerification.VerifyScene(Check);
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+        if (AssetDatabase.LoadAssetAtPath<AnimatorController>("Assets/TestPlayer.controller") == null)
+        {
+            AnimatorController controller = AnimatorController.CreateAnimatorControllerAtPath("Assets/TestPlayer.controller");
+            foreach (string name in new[] { "Player_Idle", "Player_Walk", "Player_Jump", "Player_Dash" })
+                controller.layers[0].stateMachine.AddState(name);
+        }
+        SessionState.SetBool(Pending + ".MeleeOnly", true);
+        StartPlayMode();
     }
 
     private static void PumpPlayerLoop()
     {
         EditorApplication.QueuePlayerLoopUpdate();
-        if (EditorApplication.timeSinceStartup - started > 30d)
-            Finish(1, "FAIL: Play Mode verification did not complete within 30 seconds.");
+        if (EditorApplication.timeSinceStartup - started > 60d)
+            Finish(1, "FAIL: Play Mode verification did not complete within 60 seconds.");
     }
 
     private static void Finish(int code, string message)
@@ -75,6 +144,7 @@ public static class CombatIntegrationVerification
 
     private static IEnumerator Verify()
     {
+        var originalSimulation = Physics2D.simulationMode;
         Physics2D.simulationMode = SimulationMode2D.Script;
         // Batch mode has no focused Game View; route simulated keyboard input to the player.
         InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
@@ -257,9 +327,9 @@ public static class CombatIntegrationVerification
         yield return null;
 
         // Exercise the real Mouse binding, PlayerInput UnityEvent and Player.Update path.
-        Get<CombatCooldown>(player, "combatCooldown").Tick(1f);
+        Get<WeaponSkillCooldowns>(pickup, "skillCooldowns").Tick(1f);
         player.StateMachine.Initialize(new PlayerState(player, player.StateMachine));
-        Set(player, "castDuration", 10f);
+        Set(pickup.GetSkill(0), "castDuration", 10f);
         before = Object.FindObjectsByType<SpellProjectile>(FindObjectsSortMode.None).Length;
         InputSystem.QueueStateEvent(mouse, new MouseState().WithButton(MouseButton.Left));
         InputSystem.Update();
@@ -300,6 +370,12 @@ public static class CombatIntegrationVerification
         Check(deadPlayerPickup.Owner == null && player.EquippedWeapon == pickup, "Dead player cannot pick up or swap weapons.");
         InputSystem.RemoveDevice(mouse);
         InputSystem.RemoveDevice(keyboard);
+        // Subsequent suites rely on FixedUpdate advancing bodies and their transforms.
+        Physics2D.simulationMode = originalSimulation;
+        IEnumerator meleeChecks = MeleeWeaponVerification.Verify(Check);
+        while (meleeChecks.MoveNext()) yield return meleeChecks.Current;
+        IEnumerator skillChecks = WeaponSkillsVerification.Verify(Check);
+        while (skillChecks.MoveNext()) yield return skillChecks.Current;
         WeaponChestVerification.VerifyLoot(Check);
         yield return null; // Flush the loot fixtures destroyed at the end of the previous checks.
         IEnumerator chestChecks = WeaponChestVerification.VerifyChest(Check);

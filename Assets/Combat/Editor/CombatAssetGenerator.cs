@@ -50,6 +50,9 @@ public static class CombatAssetGenerator
             weapon.GetComponent<Animator>().runtimeAnimatorController = weaponController;
             SerializedObject settings = new SerializedObject(component);
             settings.FindProperty("spellPrefab").objectReferenceValue = AssetDatabase.LoadAssetAtPath<GameObject>(spellPath).GetComponent<SpellProjectile>();
+            settings.FindProperty("primarySkill.useSkillRangeForProjectile").boolValue = true;
+            settings.FindProperty("secondarySkill.range").floatValue = 4.5f;
+            settings.FindProperty("secondarySkill.cooldown").floatValue = 2.5f;
             settings.ApplyModifiedPropertiesWithoutUndo();
             PrefabUtility.SaveAsPrefabAsset(weapon, weaponPath);
             Object.DestroyImmediate(weapon);

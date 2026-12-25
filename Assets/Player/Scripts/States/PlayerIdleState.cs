@@ -13,10 +13,7 @@ public class PlayerIdleState : PlayerState
 
         player.Animator.CrossFade("Player_Idle", 0.1f);
 
-        player.Rb.linearVelocity = new UnityEngine.Vector2(
-            0,
-            player.Rb.linearVelocity.y
-        );
+        player.SetInstantHorizontalMovement(0f);
 
         Debug.Log("ENTER IDLE");
     }

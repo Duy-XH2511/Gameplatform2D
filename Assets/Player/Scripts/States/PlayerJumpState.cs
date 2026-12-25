@@ -31,7 +31,7 @@ public class PlayerJumpState : PlayerState
 
         player.Flip(xInput);
 
-        player.Rb.linearVelocity = new Vector2(xInput * player.MoveSpeed,player.Rb.linearVelocity.y);
+        player.SetInstantHorizontalMovement(xInput);
 
         // Đã thực sự rời khỏi mặt đất
         if (!player.IsGrounded())

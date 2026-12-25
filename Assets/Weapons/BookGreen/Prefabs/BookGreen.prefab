@@ -128,7 +128,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 25
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3919877505726940893, guid: daf2bf47205f2af4490021ab652d358a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -176,5 +176,48 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   spellPrefab: {fileID: 2556867035858823469, guid: 08cd3fbb27add004791be4217e111049, type: 3}
   heldLocalScale: {x: 6, y: 7.5, z: 1}
+  primarySkill:
+    skillName: Ice Bolt
+    kind: 0
+    cooldown: 0.5
+    castDuration: 0.7
+    lockMovement: 1
+    windup: 0
+    damage: 2
+    animationName: Weapon_Cast
+    projectilePrefab: {fileID: 0}
+    range: 6
+    useSkillRangeForProjectile: 1
+    radius: 1
+    forwardOffset: 1
+    effectColor: {r: 0.55, g: 0.9, b: 1, a: 1}
+    effectSprite: {fileID: 0}
+    effectPrefab: {fileID: 0}
+    effectDuration: 0.25
+    effectSize: {x: 0.8, y: 2}
+    effectRotation: -90
+    dropHeight: 4
+    fallDuration: 0.15
+  secondarySkill:
+    skillName: Ice Fall
+    kind: 1
+    cooldown: 2.5
+    castDuration: 1.15
+    lockMovement: 1
+    windup: 0.75
+    damage: 3
+    animationName: Weapon_Cast
+    projectilePrefab: {fileID: 0}
+    range: 7
+    radius: 1.2
+    forwardOffset: 1
+    effectColor: {r: 0.55, g: 0.9, b: 1, a: 1}
+    effectSprite: {fileID: -247037112251525876, guid: 6a9f533fb08429845b962eb7db96b29f, type: 3}
+    effectPrefab: {fileID: 0}
+    effectDuration: 0.25
+    effectSize: {x: 2.4, y: 0.8}
+    effectRotation: -90
+    dropHeight: 4
+    fallDuration: 0.15
   idleAnimationName: Weapon_Idle
   castAnimationName: Weapon_Cast

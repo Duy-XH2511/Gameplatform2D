@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 7347a3fa40fb6854ab2e004338ce28be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3042653203826525831
+    second: vegetations_0
+  - first:
+      213: -7314190292942553318
+    second: vegetations_1
+  - first:
+      213: -6582538136120996275
+    second: vegetations_2
+  - first:
+      213: 3030705743718319392
+    second: vegetations_3
+  - first:
+      213: 5124003290626162013
+    second: vegetations_4
+  - first:
+      213: 7216872471479133193
+    second: vegetations_5
+  - first:
+      213: 2530406343981500090
+    second: vegetations_6
+  - first:
+      213: -4871770000552396160
+    second: vegetations_7
+  - first:
+      213: 6970192544224698951
+    second: vegetations_8
+  - first:
+      213: 973206583090378518
+    second: vegetations_9
+  - first:
+      213: 357571573374872348
+    second: vegetations_10
+  - first:
+      213: 3153570641977310938
+    second: vegetations_11
+  - first:
+      213: -1584608056924035054
+    second: vegetations_12
+  - first:
+      213: 7330631970952279052
+    second: vegetations_13
+  - first:
+      213: -1746290420875228193
+    second: vegetations_14
+  - first:
+      213: 8441271190850077642
+    second: vegetations_15
+  - first:
+      213: -6135299572965268723
+    second: vegetations_16
+  - first:
+      213: 2015316730883898965
+    second: vegetations_17
+  - first:
+      213: -2364554697924050629
+    second: vegetations_18
+  - first:
+      213: 731053028865050397
+    second: vegetations_19
+  - first:
+      213: 8446002375142763981
+    second: vegetations_20
+  - first:
+      213: -3032701808700920069
+    second: vegetations_21
+  - first:
+      213: 14469534683246794
+    second: vegetations_22
+  - first:
+      213: -3351764761779819778
+    second: vegetations_23
+  - first:
+      213: 8055952122643831552
+    second: vegetations_24
+  - first:
+      213: -6467503839654684113
+    second: vegetations_25
+  - first:
+      213: -8979164660464753020
+    second: vegetations_26
+  - first:
+      213: 3582549496867905919
+    second: vegetations_27
+  - first:
+      213: -3232270064823179887
+    second: vegetations_28
+  - first:
+      213: -4465619253581537560
+    second: vegetations_29
+  - first:
+      213: 4859981836131695787
+    second: vegetations_30
+  - first:
+      213: -2682056248302647467
+    second: vegetations_31
+  - first:
+      213: 1770369316723645046
+    second: vegetations_32
+  - first:
+      213: -5333494005627552864
+    second: vegetations_33
+  - first:
+      213: -3229141904218283849
+    second: vegetations_34
+  - first:
+      213: 3847323473223287456
+    second: vegetations_35
+  - first:
+      213: -7285814557325601508
+    second: vegetations_36
+  - first:
+      213: 1692426240664207439
+    second: vegetations_37
+  - first:
+      213: 2708518542246244548
+    second: vegetations_38
+  - first:
+      213: -8627550193313059585
+    second: vegetations_39
+  - first:
+      213: -132271751590354649
+    second: vegetations_40
+  - first:
+      213: -5107951706712570830
+    second: vegetations_41
+  - first:
+      213: -6241437331916883899
+    second: vegetations_42
+  - first:
+      213: 830804022666899179
+    second: vegetations_43
+  - first:
+      213: -8101228299489265121
+    second: vegetations_44
+  - first:
+      213: 1591038799492686760
+    second: vegetations_45
+  - first:
+      213: -7908972681332194442
+    second: vegetations_46
+  - first:
+      213: -791528143761019453
+    second: vegetations_47
+  - first:
+      213: 2807666514784807846
+    second: vegetations_48
+  - first:
+      213: -3712643759653799269
+    second: vegetations_49
+  - first:
+      213: -2072206627408103101
+    second: vegetations_50
+  - first:
+      213: -3293601333771327582
+    second: vegetations_51
+  - first:
+      213: 3201097382053350775
+    second: vegetations_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vegetations_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 239
+        width: 37
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786c8ccd7fca93a20800000000000000
+      internalID: 3042653203826525831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 239
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f7c894ea6ce7a90800000000000000
+      internalID: -7314190292942553318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 239
+        width: 40
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ecb04e07026a4a0800000000000000
+      internalID: -6582538136120996275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 239
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025011901da3f0a20800000000000000
+      internalID: 3030705743718319392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_4
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d74bd38dd1c1740800000000000000
+      internalID: 5124003290626162013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_5
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 239
+        width: 47
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9042fc3b64b772460800000000000000
+      internalID: 7216872471479133193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 239
+        width: 32
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab68966c92fcd1320800000000000000
+      internalID: 2530406343981500090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_7
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a7ba90ffef36cb0800000000000000
+      internalID: -4871770000552396160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_8
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 239
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742e69670391bb060800000000000000
+      internalID: 6970192544224698951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 207
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6177c262b36818d00800000000000000
+      internalID: 973206583090378518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 207
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b69c4937956f400800000000000000
+      internalID: 357571573374872348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_11
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 207
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade78216acbb3cb20800000000000000
+      internalID: 3153570641977310938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_12
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 207
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21822da2e57520ae0800000000000000
+      internalID: -1584608056924035054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 207
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c047bbf20f2abb560800000000000000
+      internalID: 7330631970952279052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_14
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 207
+        width: 48
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb801d4d1ee3c7e0800000000000000
+      internalID: -1746290420875228193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_15
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 207
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac38b5f9c6b652570800000000000000
+      internalID: 8441271190850077642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 175
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03acca6b890bdaa0800000000000000
+      internalID: -6135299572965268723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 175
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e7c3e93e7d7fb10800000000000000
+      internalID: 2015316730883898965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_18
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 175
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31814ab70a6f2fd0800000000000000
+      internalID: -2364554697924050629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_19
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 175
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1789714bd8352a00800000000000000
+      internalID: 731053028865050397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_20
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 159
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd6d7e496a363570800000000000000
+      internalID: 8446002375142763981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_21
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 175
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe62bed5cda9e5d0800000000000000
+      internalID: -3032701808700920069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_22
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 175
+        width: 48
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac03cd217f7633000800000000000000
+      internalID: 14469534683246794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_23
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 175
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa217325b32c71d0800000000000000
+      internalID: -3351764761779819778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 159
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b5db5f5cd7ccf60800000000000000
+      internalID: 8055952122643831552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_25
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 159
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a58ed268fce36a0800000000000000
+      internalID: -6467503839654684113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_26
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 159
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486e141a059936380800000000000000
+      internalID: -8979164660464753020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_27
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 159
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71e01749c5c7b130800000000000000
+      internalID: 3582549496867905919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_28
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 63
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195e518508ba423d0800000000000000
+      internalID: -3232270064823179887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 159
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee9020e2fee602c0800000000000000
+      internalID: -4465619253581537560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_30
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 159
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacfa7d0bbf127340800000000000000
+      internalID: 4859981836131695787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_31
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 63
+        width: 47
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557cd446d0c67cad0800000000000000
+      internalID: -2682056248302647467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_32
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 63
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a5094838d919810800000000000000
+      internalID: 1770369316723645046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_33
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 63
+        width: 37
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abf4eeb57f9bf5b0800000000000000
+      internalID: -5333494005627552864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_34
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 63
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0adbdfb88cf23d0800000000000000
+      internalID: -3229141904218283849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_35
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 63
+        width: 40
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a20f7d9050746530800000000000000
+      internalID: 3847323473223287456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_36
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 63
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15dc33134693ea90800000000000000
+      internalID: -7285814557325601508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_37
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 63
+        width: 32
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f400753f2b4bc7710800000000000000
+      internalID: 1692426240664207439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_38
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 63
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0752a8347969520800000000000000
+      internalID: 2708518542246244548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_39
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 31
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffce8b55fc8c44880800000000000000
+      internalID: -8627550193313059585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_40
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 31
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72163a0fa831a2ef0800000000000000
+      internalID: -132271751590354649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_41
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 31
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2340c8f5cf8ec19b0800000000000000
+      internalID: -5107951706712570830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_42
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 31
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5487b3fa0d5f169a0800000000000000
+      internalID: -6241437331916883899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 31
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beea6095bdb978b00800000000000000
+      internalID: 830804022666899179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_44
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 31
+        width: 48
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ab994a8c7a29f80800000000000000
+      internalID: -8101228299489265121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_45
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 31
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a320a3cb51841610800000000000000
+      internalID: 1591038799492686760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_46
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6730de6ff3fad3290800000000000000
+      internalID: -7908972681332194442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_47
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd6661d85de305f0800000000000000
+      internalID: -791528143761019453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abe18dc1d5d6f620800000000000000
+      internalID: 2807666514784807846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_49
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 0
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ab348cb2a0a7cc0800000000000000
+      internalID: -3712643759653799269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_50
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 0
+        width: 62
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34931282d0b0e33e0800000000000000
+      internalID: -2072206627408103101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_51
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 48
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7aec48907ca42d0800000000000000
+      internalID: -3293601333771327582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegetations_52
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 0
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d09bcdb159c6c20800000000000000
+      internalID: 3201097382053350775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vegetations_0: 3042653203826525831
+      vegetations_1: -7314190292942553318
+      vegetations_10: 357571573374872348
+      vegetations_11: 3153570641977310938
+      vegetations_12: -1584608056924035054
+      vegetations_13: 7330631970952279052
+      vegetations_14: -1746290420875228193
+      vegetations_15: 8441271190850077642
+      vegetations_16: -6135299572965268723
+      vegetations_17: 2015316730883898965
+      vegetations_18: -2364554697924050629
+      vegetations_19: 731053028865050397
+      vegetations_2: -6582538136120996275
+      vegetations_20: 8446002375142763981
+      vegetations_21: -3032701808700920069
+      vegetations_22: 14469534683246794
+      vegetations_23: -3351764761779819778
+      vegetations_24: 8055952122643831552
+      vegetations_25: -6467503839654684113
+      vegetations_26: -8979164660464753020
+      vegetations_27: 3582549496867905919
+      vegetations_28: -3232270064823179887
+      vegetations_29: -4465619253581537560
+      vegetations_3: 3030705743718319392
+      vegetations_30: 4859981836131695787
+      vegetations_31: -2682056248302647467
+      vegetations_32: 1770369316723645046
+      vegetations_33: -5333494005627552864
+      vegetations_34: -3229141904218283849
+      vegetations_35: 3847323473223287456
+      vegetations_36: -7285814557325601508
+      vegetations_37: 1692426240664207439
+      vegetations_38: 2708518542246244548
+      vegetations_39: -8627550193313059585
+      vegetations_4: 5124003290626162013
+      vegetations_40: -132271751590354649
+      vegetations_41: -5107951706712570830
+      vegetations_42: -6241437331916883899
+      vegetations_43: 830804022666899179
+      vegetations_44: -8101228299489265121
+      vegetations_45: 1591038799492686760
+      vegetations_46: -7908972681332194442
+      vegetations_47: -791528143761019453
+      vegetations_48: 2807666514784807846
+      vegetations_49: -3712643759653799269
+      vegetations_5: 7216872471479133193
+      vegetations_50: -2072206627408103101
+      vegetations_51: -3293601333771327582
+      vegetations_52: 3201097382053350775
+      vegetations_6: 2530406343981500090
+      vegetations_7: -4871770000552396160
+      vegetations_8: 6970192544224698951
+      vegetations_9: 973206583090378518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

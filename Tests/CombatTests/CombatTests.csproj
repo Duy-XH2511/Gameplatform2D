@@ -8,6 +8,7 @@
   <ItemGroup>
     <Compile Include="../../Assets/Combat/HealthPool.cs" Link="HealthPool.cs" Condition="Exists('../../Assets/Combat/HealthPool.cs')" />
     <Compile Include="../../Assets/Combat/CombatCooldown.cs" Link="CombatCooldown.cs" Condition="Exists('../../Assets/Combat/CombatCooldown.cs')" />
+    <Compile Include="../../Assets/Combat/WeaponSkillCooldowns.cs" Link="WeaponSkillCooldowns.cs" Condition="Exists('../../Assets/Combat/WeaponSkillCooldowns.cs')" />
     <Compile Include="../../Assets/Combat/ProjectileTravel.cs" Link="ProjectileTravel.cs" Condition="Exists('../../Assets/Combat/ProjectileTravel.cs')" />
   </ItemGroup>
 </Project>

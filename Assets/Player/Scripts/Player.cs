@@ -7,6 +7,10 @@ public class Player : MonoBehaviour
 {
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 5f;
+    [SerializeField, Min(0f), Tooltip("Horizontal acceleration in units/s². Zero keeps instant movement.")]
+    private float moveAcceleration;
+    [SerializeField, Min(0f), Tooltip("Horizontal braking in units/s². Zero uses Move Acceleration.")]
+    private float moveDeceleration;
 
     [Header("Jump")]
     [SerializeField] private float jumpForce = 10f;
@@ -23,21 +27,21 @@ public class Player : MonoBehaviour
     [SerializeField] private float dashCooldown = 0.5f;
 
     [Header("Combat")]
+    [SerializeField] private Weapon startingWeaponPrefab;
     [SerializeField] private Transform weaponHolder;
     [SerializeField] private Vector2 heldWeaponOffset = new Vector2(1.1f, 0.1f);
     [SerializeField] private Vector2 spellSpawnOffset = new Vector2(0.65f, 0.1f);
-    [SerializeField, Min(0f)] private float spellCooldown = 0.5f;
-    [SerializeField, Min(0f)] private float castDuration = 0.15f;
 
     private Weapon equippedWeapon;
+    private bool restoredFromPreviousLevel;
     private readonly List<Collider2D> pickupOverlaps = new List<Collider2D>();
-    private CombatCooldown combatCooldown;
-    private bool attackPressed;
+    private int pendingSkill = -1;
+    private float pendingSkillExpiresAt;
     public bool HasWeapon => equippedWeapon != null && equippedWeapon.isActiveAndEnabled && equippedWeapon.Owner == this;
     public Weapon EquippedWeapon => HasWeapon ? equippedWeapon : null;
-    public float SpellCooldownRemaining => combatCooldown != null ? combatCooldown.Remaining : 0f;
-    public float CastDuration => castDuration;
-    public bool CanCastSpell => combatCooldown != null && combatCooldown.CanCast(HasWeapon, Health.IsDead) && equippedWeapon.SpellPrefab != null;
+    public float SpellCooldownRemaining => HasWeapon ? equippedWeapon.GetCooldownRemaining(0) : 0f;
+    public bool CanCastSpell => CanUseSkill(0);
+    public bool IsCasting => HasWeapon && equippedWeapon.IsCasting;
 
 
     public Rigidbody2D Rb { get; private set; }
@@ -85,21 +89,21 @@ public class Player : MonoBehaviour
         DashState = new PlayerDashState(this, StateMachine);
         FallState = new PlayerFallState(this, StateMachine);
         CombatState = new PlayerCombatState(this, StateMachine);
-        combatCooldown = new CombatCooldown(spellCooldown);
         Health.Died += HandleDeath;
     }
 
     private void Start()
     {
         StateMachine.Initialize(IdleState);
+        if (!restoredFromPreviousLevel && startingWeaponPrefab != null)
+            EquipWeapon(Instantiate(startingWeaponPrefab));
     }
 
     private void Update()
     {
-        combatCooldown.Tick(Time.deltaTime);
         if (Health.IsDead)
         {
-            attackPressed = false;
+            pendingSkill = -1;
             Rb.linearVelocity = new Vector2(0f, Rb.linearVelocity.y);
             return;
         }
@@ -109,19 +113,62 @@ public class Player : MonoBehaviour
             dashCooldownTimer -= Time.deltaTime;
         }
 
-        if (attackPressed)
+        if (pendingSkill >= 0)
         {
-            attackPressed = false;
-            TryEnterCombat();
+            if (Time.time > pendingSkillExpiresAt)
+                pendingSkill = -1;
+            else
+                TryUseSkill(pendingSkill);
         }
         StateMachine.CurrentState?.Update();
     }
 
+    private void FixedUpdate()
+    {
+        var currentState = StateMachine.CurrentState;
+        if (CombatState.LocksMovement)
+        {
+            CombatState.HoldPosition();
+            return;
+        }
+
+        if (moveAcceleration <= 0f || currentState == null || currentState == DashState || Health.IsDead)
+            return;
+
+        Vector2 velocity = Rb.linearVelocity;
+        float targetSpeed = MoveInput.x * moveSpeed;
+        float braking = moveDeceleration > 0f ? moveDeceleration : moveAcceleration;
+        float rate = targetSpeed == 0f || Mathf.Abs(velocity.x) > moveSpeed ? braking : moveAcceleration;
+        velocity.x = Mathf.MoveTowards(velocity.x, targetSpeed, rate * Time.fixedDeltaTime);
+        Rb.linearVelocity = velocity;
+    }
+
+    internal void SetInstantHorizontalMovement(float input)
+    {
+        if (moveAcceleration <= 0f)
+            Rb.linearVelocity = new Vector2(input * moveSpeed, Rb.linearVelocity.y);
+    }
+
     public void OnAttack(InputAction.CallbackContext context)
     {
-        if (context.performed && CanCastSpell)
-            attackPressed = true;
+        QueueSkill(context, 0);
     }
+
+    public void OnSecondaryAttack(InputAction.CallbackContext context) => QueueSkill(context, 1);
+
+    private void QueueSkill(InputAction.CallbackContext context, int slot)
+    {
+        if (context.performed && pendingSkill < 0 && HasWeapon && !Health.IsDead &&
+            StateMachine.CurrentState != DashState &&
+            (CanUseSkill(slot) || equippedWeapon.GetSkill(slot)?.Kind == WeaponSkillKind.Melee))
+        {
+            pendingSkill = slot;
+            pendingSkillExpiresAt = Time.time + 0.15f;
+        }
+    }
+
+    public bool CanUseSkill(int slot) => HasWeapon && !Health.IsDead && StateMachine.CurrentState != DashState &&
+        StateMachine.CurrentState != CombatState && equippedWeapon.CanUseSkill(slot);
 
     public void OnPickWeapon(InputAction.CallbackContext context)
     {
@@ -174,13 +221,20 @@ public class Player : MonoBehaviour
         return nearestWeapon != null && EquipWeapon(nearestWeapon);
     }
 
-    public bool TryEnterCombat()
+    public bool TryEnterCombat() => TryUseSkill(0);
+
+    public bool TryUseSkill(int slot)
     {
-        if (!CanCastSpell || StateMachine.CurrentState == null ||
-            StateMachine.CurrentState == DashState || StateMachine.CurrentState == CombatState)
+        if (!CanUseSkill(slot) || StateMachine.CurrentState == null)
             return false;
 
-        StateMachine.changeState(CombatState);
+        Flip(MoveInput.x);
+        Vector3 offset = new Vector3(spellSpawnOffset.x * FacingDirection, spellSpawnOffset.y, 0f);
+        if (!equippedWeapon.TryUseSkill(slot, offset)) return false;
+        pendingSkill = -1;
+        // Melee animates the held weapon while locomotion keeps running, jumping and turning.
+        if (equippedWeapon.GetSkill(slot).Kind != WeaponSkillKind.Melee)
+            StateMachine.changeState(CombatState);
         return true;
     }
 
@@ -190,35 +244,44 @@ public class Player : MonoBehaviour
             return false;
 
         if (equippedWeapon != null && equippedWeapon != weapon)
+        {
             equippedWeapon.Drop();
+            if (StateMachine.CurrentState == CombatState) CombatState.ReturnToMovement();
+        }
         equippedWeapon = weapon;
-        attackPressed = false;
+        pendingSkill = -1;
         return true;
+    }
+
+    public void RestoreProgress(int currentHealth, int maximumHealth, Weapon weapon)
+    {
+        Health.Restore(currentHealth, maximumHealth);
+        restoredFromPreviousLevel = true;
+        if (weapon != null && !EquipWeapon(weapon))
+            throw new System.InvalidOperationException("Could not restore the carried weapon.");
     }
 
     public void UnequipWeapon()
     {
         if (equippedWeapon != null)
             equippedWeapon.Drop();
+        if (StateMachine.CurrentState == CombatState) CombatState.ReturnToMovement();
         equippedWeapon = null;
-        attackPressed = false;
+        pendingSkill = -1;
     }
 
-    public bool TryCastSpell()
-    {
-        if (!CanCastSpell || !combatCooldown.TryStart(HasWeapon, Health.IsDead))
-            return false;
+    public bool TryCastSpell() => TryUseSkill(0);
 
-        Vector3 position = transform.position + new Vector3(spellSpawnOffset.x * FacingDirection, spellSpawnOffset.y, 0f);
-        SpellProjectile spell = Instantiate(equippedWeapon.SpellPrefab, position, Quaternion.identity);
-        spell.Launch(this, FacingDirection);
-        equippedWeapon.BeginCast(castDuration);
-        return true;
+    private void OnDisable()
+    {
+        pendingSkill = -1;
+        EquippedWeapon?.CancelCast();
+        CombatState?.RestoreGravity();
     }
 
     private void HandleDeath()
     {
-        attackPressed = false;
+        pendingSkill = -1;
         JumpPressed = false;
         DashPressed = false;
         EquippedWeapon?.CancelCast();
@@ -244,7 +307,7 @@ public class Player : MonoBehaviour
     // Nhận Space từ Player Input
     public void OnJump(InputAction.CallbackContext context)
     {
-        if (context.performed)
+        if (context.performed && !CombatState.LocksMovement)
             JumpPressed = true;
     }
 
@@ -287,7 +350,7 @@ public class Player : MonoBehaviour
     }
     public void OnDash(InputAction.CallbackContext context)
     {
-        if (context.performed && CanDash)
+        if (context.performed && CanDash && !CombatState.LocksMovement)
         {
             DashPressed = true;
         }

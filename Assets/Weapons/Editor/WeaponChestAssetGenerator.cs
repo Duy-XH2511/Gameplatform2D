@@ -16,9 +16,9 @@ public static class WeaponChestAssetGenerator
         Directory.CreateDirectory(Folder + "/Data");
         AssetDatabase.Refresh();
         var data = new List<WeaponData>();
-        AddWeapon(data, "Wand", "wand", WeaponRarity.Common, "Assets/Combat/Prefabs/WeaponPickup.prefab");
-        AddWeapon(data, "BookGreen", "book-green", WeaponRarity.Rare, "Assets/Weapons/BookGreen/Prefabs/BookGreen.prefab");
-        AddWeapon(data, "LightningBook", "lightning-book", WeaponRarity.Epic, "Assets/Weapons/LightningBook/Prefabs/LightningBook.prefab");
+        AddWeapon(data, "Firebook", "fire-book", WeaponRarity.Common, "Assets/Weapons/firebook/Prefabs/Firebook.prefab");
+        AddWeapon(data, "StoneBook", "stone-book", WeaponRarity.Common, "Assets/Weapons/StoneBook/Prefabs/StoneBook.prefab");
+        AddWeapon(data, "LightningBook", "lightning-book", WeaponRarity.Common, "Assets/Weapons/LightningBook/Prefabs/LightningBook.prefab");
 
         string tablePath = Folder + "/DefaultWeaponLootTable.asset";
         WeaponLootTable table = AssetDatabase.LoadAssetAtPath<WeaponLootTable>(tablePath);
@@ -29,6 +29,9 @@ public static class WeaponChestAssetGenerator
             SerializedProperty entries = settings.FindProperty("weapons");
             entries.arraySize = data.Count;
             for (int i = 0; i < data.Count; i++) entries.GetArrayElementAtIndex(i).objectReferenceValue = data[i];
+            settings.FindProperty("commonWeight").floatValue = 100f;
+            foreach (string weight in new[] { "rareWeight", "epicWeight", "legendaryWeight" })
+                settings.FindProperty(weight).floatValue = 0f;
             settings.ApplyModifiedPropertiesWithoutUndo();
             AssetDatabase.CreateAsset(table, tablePath);
         }

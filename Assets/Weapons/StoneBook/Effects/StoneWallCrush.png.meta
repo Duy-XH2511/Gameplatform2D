@@ -1,0 +1,1833 @@
+fileFormatVersion: 2
+guid: 239714e48b0c5bf9a3e66fe5fcb05ba4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 25762637741717739
+    second: StoneWallCrush_00
+  - first:
+      213: 23811078406018340
+    second: StoneWallCrush_01
+  - first:
+      213: 24169820536953354
+    second: StoneWallCrush_02
+  - first:
+      213: 24559460244445347
+    second: StoneWallCrush_03
+  - first:
+      213: 25992167074499622
+    second: StoneWallCrush_04
+  - first:
+      213: 24870433729416947
+    second: StoneWallCrush_05
+  - first:
+      213: 25471176124992401
+    second: StoneWallCrush_06
+  - first:
+      213: 25570919843591078
+    second: StoneWallCrush_07
+  - first:
+      213: 24879942370248184
+    second: StoneWallCrush_08
+  - first:
+      213: 26807978412753595
+    second: StoneWallCrush_09
+  - first:
+      213: 26703416364577317
+    second: StoneWallCrush_10
+  - first:
+      213: 24149061644898367
+    second: StoneWallCrush_11
+  - first:
+      213: 22659207632951686
+    second: StoneWallCrush_12
+  - first:
+      213: 26717809223160180
+    second: StoneWallCrush_13
+  - first:
+      213: 22682648029316298
+    second: StoneWallCrush_14
+  - first:
+      213: 23349947267376180
+    second: StoneWallCrush_15
+  - first:
+      213: 25252578488697321
+    second: StoneWallCrush_16
+  - first:
+      213: 24784306503226172
+    second: StoneWallCrush_17
+  - first:
+      213: 23811493612862029
+    second: StoneWallCrush_18
+  - first:
+      213: 23155439437971687
+    second: StoneWallCrush_19
+  - first:
+      213: 24229538409843770
+    second: StoneWallCrush_20
+  - first:
+      213: 23419668456073729
+    second: StoneWallCrush_21
+  - first:
+      213: 26413105611783877
+    second: StoneWallCrush_22
+  - first:
+      213: 23605192848466166
+    second: StoneWallCrush_23
+  - first:
+      213: 22958225357812521
+    second: StoneWallCrush_24
+  - first:
+      213: 25387556495561006
+    second: StoneWallCrush_25
+  - first:
+      213: 24268816707281084
+    second: StoneWallCrush_26
+  - first:
+      213: 25991226700447870
+    second: StoneWallCrush_27
+  - first:
+      213: 26283625465387299
+    second: StoneWallCrush_28
+  - first:
+      213: 23686909201106643
+    second: StoneWallCrush_29
+  - first:
+      213: 23685625672349960
+    second: StoneWallCrush_30
+  - first:
+      213: 25410057364390869
+    second: StoneWallCrush_31
+  - first:
+      213: 25705654481007274
+    second: StoneWallCrush_32
+  - first:
+      213: 26532246573761859
+    second: StoneWallCrush_33
+  - first:
+      213: 26883277602209038
+    second: StoneWallCrush_34
+  - first:
+      213: 24194963985493808
+    second: StoneWallCrush_35
+  - first:
+      213: 24940908213791375
+    second: StoneWallCrush_36
+  - first:
+      213: 25913312454728454
+    second: StoneWallCrush_37
+  - first:
+      213: 24858255498847162
+    second: StoneWallCrush_38
+  - first:
+      213: 24761174254261059
+    second: StoneWallCrush_39
+  - first:
+      213: 24643288954075382
+    second: StoneWallCrush_40
+  - first:
+      213: 24161710789245901
+    second: StoneWallCrush_41
+  - first:
+      213: 25643512117138576
+    second: StoneWallCrush_42
+  - first:
+      213: 25553417579721776
+    second: StoneWallCrush_43
+  - first:
+      213: 24388313404333211
+    second: StoneWallCrush_44
+  - first:
+      213: 23739671802727442
+    second: StoneWallCrush_45
+  - first:
+      213: 24419803443963834
+    second: StoneWallCrush_46
+  - first:
+      213: 26265716686208453
+    second: StoneWallCrush_47
+  - first:
+      213: 26828525666897046
+    second: StoneWallCrush_48
+  - first:
+      213: 23802377843332842
+    second: StoneWallCrush_49
+  - first:
+      213: 26096622979268284
+    second: StoneWallCrush_50
+  - first:
+      213: 24916999389910209
+    second: StoneWallCrush_51
+  - first:
+      213: 23497496353492501
+    second: StoneWallCrush_52
+  - first:
+      213: 23328069916871251
+    second: StoneWallCrush_53
+  - first:
+      213: 24463755036388719
+    second: StoneWallCrush_54
+  - first:
+      213: 23680247178080746
+    second: StoneWallCrush_55
+  - first:
+      213: 26682754706633686
+    second: StoneWallCrush_56
+  - first:
+      213: 25701586336059864
+    second: StoneWallCrush_57
+  - first:
+      213: 26884552496506496
+    second: StoneWallCrush_58
+  - first:
+      213: 22764308976675357
+    second: StoneWallCrush_59
+  - first:
+      213: 26321206510037235
+    second: StoneWallCrush_60
+  - first:
+      213: 24511746061950840
+    second: StoneWallCrush_61
+  - first:
+      213: 26822657398373149
+    second: StoneWallCrush_62
+  - first:
+      213: 26088768874170479
+    second: StoneWallCrush_63
+  - first:
+      213: 26231184109230777
+    second: StoneWallCrush_64
+  - first:
+      213: 26098011348954062
+    second: StoneWallCrush_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.137931034}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StoneWallCrush_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb781287fb865b000800000000000000
+      internalID: 25762637741717739
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_01
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24151cb60c9854000800000000000000
+      internalID: 23811078406018340
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_02
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ada63df52de55000800000000000000
+      internalID: 24169820536953354
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_03
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d8beefb24057000800000000000000
+      internalID: 24559460244445347
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_04
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260c6bfdbc575c000800000000000000
+      internalID: 25992167074499622
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_05
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30eda17875b58000800000000000000
+      internalID: 24870433729416947
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_06
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 1044
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910bf154e67d5a000800000000000000
+      internalID: 25471176124992401
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a673dbb99dd85a000800000000000000
+      internalID: 25570919843591078
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_08
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c502ff2c6458000800000000000000
+      internalID: 24879942370248184
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_09
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4270deb63d5f000800000000000000
+      internalID: 26807978412753595
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_10
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2532b39e9dde5e000800000000000000
+      internalID: 26703416364577317
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_11
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd0009171cb55000800000000000000
+      internalID: 24149061644898367
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_12
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8699dae56d8050000800000000000000
+      internalID: 22659207632951686
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_13
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 928
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7451ecb7b4eb5e000800000000000000
+      internalID: 26717809223160180
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca445a8abf9550000800000000000000
+      internalID: 22682648029316298
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_15
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34646540a7f452000800000000000000
+      internalID: 23349947267376180
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_16
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9417b1a16b759000800000000000000
+      internalID: 25252578488697321
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_17
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c132109320d58000800000000000000
+      internalID: 24784306503226172
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_18
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dba5d626d9854000800000000000000
+      internalID: 23811493612862029
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_19
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78051debf4352000800000000000000
+      internalID: 23155439437971687
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_20
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 812
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8cfd05a31456000800000000000000
+      internalID: 24229538409843770
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ea147b103453000800000000000000
+      internalID: 23419668456073729
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_22
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5be676194d65d000800000000000000
+      internalID: 26413105611783877
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_23
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f660963eccdc53000800000000000000
+      internalID: 23605192848466166
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_24
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29332063629051000800000000000000
+      internalID: 22958225357812521
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_25
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e11a21ed9315a000800000000000000
+      internalID: 25387556495561006
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_26
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce0f4365c3856000800000000000000
+      internalID: 24268816707281084
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_27
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 696
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec0c10ae2565c000800000000000000
+      internalID: 25991226700447870
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2319466fd1605d000800000000000000
+      internalID: 26283625465387299
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_29
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d346c2501e2754000800000000000000
+      internalID: 23686909201106643
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_30
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b97b78f32554000800000000000000
+      internalID: 23685625672349960
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_31
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d543ed0250465a000800000000000000
+      internalID: 25410057364390869
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_32
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa320f1428535b000800000000000000
+      internalID: 25705654481007274
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_33
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43451f0cf0425e000800000000000000
+      internalID: 26532246573761859
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_34
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 580
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebde0d332825f000800000000000000
+      internalID: 26883277602209038
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306fb50931f555000800000000000000
+      internalID: 24194963985493808
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_36
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6a75b69f9b58000800000000000000
+      internalID: 24940908213791375
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_37
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065bd13705105c000800000000000000
+      internalID: 25913312454728454
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_38
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa3bea0735058000800000000000000
+      internalID: 24858255498847162
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_39
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4393a52328f857000800000000000000
+      internalID: 24761174254261059
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_40
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67834d4f08c57000800000000000000
+      internalID: 24643288954075382
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_41
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 464
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3bc2acf2d655000800000000000000
+      internalID: 24161710789245901
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9014896ea31a5b000800000000000000
+      internalID: 25643512117138576
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_43
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f4a2a9b2c85a000800000000000000
+      internalID: 25553417579721776
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_44
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdc22b50aa556000800000000000000
+      internalID: 24388313404333211
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_45
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cce2101b5754000800000000000000
+      internalID: 23739671802727442
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_46
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba27c38daec156000800000000000000
+      internalID: 24419803443963834
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_47
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53ddab887505d000800000000000000
+      internalID: 26265716686208453
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_48
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 348
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960c39e666505f000800000000000000
+      internalID: 26828525666897046
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5629f4229054000800000000000000
+      internalID: 23802377843332842
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_50
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3e8486bdb65c000800000000000000
+      internalID: 26096622979268284
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_51
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1148101e18558000800000000000000
+      internalID: 24916999389910209
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_52
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ce4233d97a53000800000000000000
+      internalID: 23497496353492501
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_53
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cab088c1e052000800000000000000
+      internalID: 23328069916871251
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_54
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fedd0d4a7e956000800000000000000
+      internalID: 24463755036388719
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_55
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 232
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea313e310f2154000800000000000000
+      internalID: 23680247178080746
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f3eaf3d2cb5e000800000000000000
+      internalID: 26682754706633686
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_57
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d891b9e3744f5b000800000000000000
+      internalID: 25701586336059864
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_58
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e67fa95b835f000800000000000000
+      internalID: 26884552496506496
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_59
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daa1cb604e050000800000000000000
+      internalID: 22764308976675357
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_60
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3281774ff825d000800000000000000
+      internalID: 26321206510037235
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_61
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dfd89c4d1557000800000000000000
+      internalID: 24511746061950840
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_62
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 116
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7b2996104b5f000800000000000000
+      internalID: 26822657398373149
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f485fd998af5c000800000000000000
+      internalID: 26088768874170479
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_64
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95ade7a1f315d000800000000000000
+      internalID: 26231184109230777
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWallCrush_65
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 0
+        width: 248
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.137931034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6bccc700b85c000800000000000000
+      internalID: 26098011348954062
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StoneWallCrush_00: 25762637741717739
+      StoneWallCrush_01: 23811078406018340
+      StoneWallCrush_02: 24169820536953354
+      StoneWallCrush_03: 24559460244445347
+      StoneWallCrush_04: 25992167074499622
+      StoneWallCrush_05: 24870433729416947
+      StoneWallCrush_06: 25471176124992401
+      StoneWallCrush_07: 25570919843591078
+      StoneWallCrush_08: 24879942370248184
+      StoneWallCrush_09: 26807978412753595
+      StoneWallCrush_10: 26703416364577317
+      StoneWallCrush_11: 24149061644898367
+      StoneWallCrush_12: 22659207632951686
+      StoneWallCrush_13: 26717809223160180
+      StoneWallCrush_14: 22682648029316298
+      StoneWallCrush_15: 23349947267376180
+      StoneWallCrush_16: 25252578488697321
+      StoneWallCrush_17: 24784306503226172
+      StoneWallCrush_18: 23811493612862029
+      StoneWallCrush_19: 23155439437971687
+      StoneWallCrush_20: 24229538409843770
+      StoneWallCrush_21: 23419668456073729
+      StoneWallCrush_22: 26413105611783877
+      StoneWallCrush_23: 23605192848466166
+      StoneWallCrush_24: 22958225357812521
+      StoneWallCrush_25: 25387556495561006
+      StoneWallCrush_26: 24268816707281084
+      StoneWallCrush_27: 25991226700447870
+      StoneWallCrush_28: 26283625465387299
+      StoneWallCrush_29: 23686909201106643
+      StoneWallCrush_30: 23685625672349960
+      StoneWallCrush_31: 25410057364390869
+      StoneWallCrush_32: 25705654481007274
+      StoneWallCrush_33: 26532246573761859
+      StoneWallCrush_34: 26883277602209038
+      StoneWallCrush_35: 24194963985493808
+      StoneWallCrush_36: 24940908213791375
+      StoneWallCrush_37: 25913312454728454
+      StoneWallCrush_38: 24858255498847162
+      StoneWallCrush_39: 24761174254261059
+      StoneWallCrush_40: 24643288954075382
+      StoneWallCrush_41: 24161710789245901
+      StoneWallCrush_42: 25643512117138576
+      StoneWallCrush_43: 25553417579721776
+      StoneWallCrush_44: 24388313404333211
+      StoneWallCrush_45: 23739671802727442
+      StoneWallCrush_46: 24419803443963834
+      StoneWallCrush_47: 26265716686208453
+      StoneWallCrush_48: 26828525666897046
+      StoneWallCrush_49: 23802377843332842
+      StoneWallCrush_50: 26096622979268284
+      StoneWallCrush_51: 24916999389910209
+      StoneWallCrush_52: 23497496353492501
+      StoneWallCrush_53: 23328069916871251
+      StoneWallCrush_54: 24463755036388719
+      StoneWallCrush_55: 23680247178080746
+      StoneWallCrush_56: 26682754706633686
+      StoneWallCrush_57: 25701586336059864
+      StoneWallCrush_58: 26884552496506496
+      StoneWallCrush_59: 22764308976675357
+      StoneWallCrush_60: 26321206510037235
+      StoneWallCrush_61: 24511746061950840
+      StoneWallCrush_62: 26822657398373149
+      StoneWallCrush_63: 26088768874170479
+      StoneWallCrush_64: 26231184109230777
+      StoneWallCrush_65: 26098011348954062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

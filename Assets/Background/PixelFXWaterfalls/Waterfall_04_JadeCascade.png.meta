@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: 436b3d6172f66414c8141a8c754c1e4d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99819abf3d020e64a94558bff84bcead
+      internalID: 430894011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_01
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbefe152f1212c348a0314fd4a948e0d
+      internalID: 1509922039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_02
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee02b2814c868041883ccb5f6b00a47
+      internalID: -1977899772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_03
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e5a8c2f6363fe947a2118d4e88f4a6e
+      internalID: -16777642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f85556ae9d88d0b408b5740f760bea21
+      internalID: -503177523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_05
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73d43f12a4d9b6c4dace85f354cf8294
+      internalID: 1596553701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_06
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 015716121368a404796daffc7c853def
+      internalID: 1066445557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_07
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 952
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35ec3253f2e96b54a972db0ca1b4b1b8
+      internalID: 1486451616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7cde5e5f6589741997a7ddd9c3041d
+      internalID: 1574131251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_09
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76d0d735829241342952dc31d32d2f61
+      internalID: -837984356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_10
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba4aef708fba144e88c34dff6a9859f
+      internalID: -194774413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1cfcc0615c2db498d1d2fd47832470
+      internalID: -252466935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec96b6a596840fe4d94815480e703099
+      internalID: 1291736022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc12aa0daedbb944b238b0514bcc29e
+      internalID: -86029947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_14
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ac0699f8275e8643b9eba89db6e1803
+      internalID: 389669485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_15
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 816
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230499ace56bb924db509fbf06c08680
+      internalID: -1773692475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03767ef579bf914f8b4bf1153138952
+      internalID: 928410919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_17
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9444ccff6bafa54aa63232670aaebfc
+      internalID: 1870730531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b03eb388543ea0243971b9fa5159c254
+      internalID: 1933999752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2268e6fc8e42ac844bc71e4d187c7b25
+      internalID: -863070841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_20
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2fa7f2f00124d74aa07390187e0fffe
+      internalID: -2024161075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_21
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f43400e83d36748bd1766f2760afbb
+      internalID: 1556384712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_22
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214264a636b4c474ca3ae7e34cdc8050
+      internalID: -246279615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 680
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02de644d2ac37d04bacfda038daed456
+      internalID: -507563611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7e16d57a705914f98abdc6ad141649
+      internalID: -880579368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a42b839ea00534aa51d0b5e32c5fff
+      internalID: 962248390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_26
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c20443ae033afb4e9dc1f5c883d22e6
+      internalID: -1884167225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_27
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beff6ea2e97793f4d85c95d285c7c0d1
+      internalID: 944004648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e019518687ba7e4fa1fb385cd1d5ce7
+      internalID: -659459363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_29
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a07f240bf05f6442aa7d143bade5cd7
+      internalID: -537646723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e405bb6d2f17fb44af4ff2044eee276
+      internalID: -1402161977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_31
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 544
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c3c09e40bec3e41924a66d0d314084
+      internalID: 2128209876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9204e044c6440674bacd6d0c9e254564
+      internalID: -1387280417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58f2873944df7f4b8b59e6d0ea2ac53
+      internalID: 238370719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9badc52f0c1ee640915b44b434b3aef
+      internalID: -2023213281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_35
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff6f4f3767a56a4b93d13dea11f268f
+      internalID: 1521339100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_36
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19cf8695b3692dc4283098c0628a7f60
+      internalID: -1580548838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_37
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e3462b3fe190f4abfcc913f5e01724
+      internalID: 466650883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cd4cfe93bbbb1345973196394cd2690
+      internalID: -1079377773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_39
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 408
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b22da10540e9447822128c7c5f5ff3
+      internalID: -1650646050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0af7e7be885ad44693ceffea966e14c
+      internalID: 868213445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa3e39474b1bd245b5dd01f1e7d2bd6
+      internalID: -1072652612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c764ae2a6d07b442b4687f687020505
+      internalID: -241100083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_43
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e9c2b50ec7a5d4b89721ac3b7c2036
+      internalID: -1681585287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca2f8f4120f169b4da81625a10b0839c
+      internalID: -1066266354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_45
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52a005ebfad0fb4c8ed829551978dd0
+      internalID: 804079179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_46
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecbfb4a93ed88346b2912f89ea7a962
+      internalID: -1189890074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_47
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 272
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040aa55dd75e56341a9605b7f3b2ea05
+      internalID: 1701731559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe8c68cf5709044493b00d966570479
+      internalID: -738157304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_49
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a6973ed31b3b874691b463a38b2f3b3
+      internalID: 1537333417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_50
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af6d6cf4f2c85c47bd7dd007fafa447
+      internalID: -168908803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecc21abaee9467c4c8c1c60bb047987a
+      internalID: -273657425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_52
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fda60f7c939dc0a439513dd9c342f591
+      internalID: 1489487873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_53
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72855a6d28392d84d842c166477bab79
+      internalID: 927678204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_54
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afef7a514ba1e454284db3ac3f846ff1
+      internalID: -437049169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_55
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 136
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9336c68b3cebbbc4b86413cdf01fe200
+      internalID: 1288018478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ffc1e2da7ddb34f803d78d33d97ed9
+      internalID: 1708075466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_57
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a48d358d7d62f4499716f91cc0c13e
+      internalID: -246911475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_58
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fa74f9758bd3248bdbd3f95b395543
+      internalID: -590096006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_04_JadeCascade_59
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abc8b8469fabc344815fe8124b43d40
+      internalID: -182785045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6db78d5e87e76f448c862fd55446a22
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Waterfall_04_JadeCascade_00: 430894011
+      Waterfall_04_JadeCascade_01: 1509922039
+      Waterfall_04_JadeCascade_02: -1977899772
+      Waterfall_04_JadeCascade_03: -16777642
+      Waterfall_04_JadeCascade_04: -503177523
+      Waterfall_04_JadeCascade_05: 1596553701
+      Waterfall_04_JadeCascade_06: 1066445557
+      Waterfall_04_JadeCascade_07: 1486451616
+      Waterfall_04_JadeCascade_08: 1574131251
+      Waterfall_04_JadeCascade_09: -837984356
+      Waterfall_04_JadeCascade_10: -194774413
+      Waterfall_04_JadeCascade_11: -252466935
+      Waterfall_04_JadeCascade_12: 1291736022
+      Waterfall_04_JadeCascade_13: -86029947
+      Waterfall_04_JadeCascade_14: 389669485
+      Waterfall_04_JadeCascade_15: -1773692475
+      Waterfall_04_JadeCascade_16: 928410919
+      Waterfall_04_JadeCascade_17: 1870730531
+      Waterfall_04_JadeCascade_18: 1933999752
+      Waterfall_04_JadeCascade_19: -863070841
+      Waterfall_04_JadeCascade_20: -2024161075
+      Waterfall_04_JadeCascade_21: 1556384712
+      Waterfall_04_JadeCascade_22: -246279615
+      Waterfall_04_JadeCascade_23: -507563611
+      Waterfall_04_JadeCascade_24: -880579368
+      Waterfall_04_JadeCascade_25: 962248390
+      Waterfall_04_JadeCascade_26: -1884167225
+      Waterfall_04_JadeCascade_27: 944004648
+      Waterfall_04_JadeCascade_28: -659459363
+      Waterfall_04_JadeCascade_29: -537646723
+      Waterfall_04_JadeCascade_30: -1402161977
+      Waterfall_04_JadeCascade_31: 2128209876
+      Waterfall_04_JadeCascade_32: -1387280417
+      Waterfall_04_JadeCascade_33: 238370719
+      Waterfall_04_JadeCascade_34: -2023213281
+      Waterfall_04_JadeCascade_35: 1521339100
+      Waterfall_04_JadeCascade_36: -1580548838
+      Waterfall_04_JadeCascade_37: 466650883
+      Waterfall_04_JadeCascade_38: -1079377773
+      Waterfall_04_JadeCascade_39: -1650646050
+      Waterfall_04_JadeCascade_40: 868213445
+      Waterfall_04_JadeCascade_41: -1072652612
+      Waterfall_04_JadeCascade_42: -241100083
+      Waterfall_04_JadeCascade_43: -1681585287
+      Waterfall_04_JadeCascade_44: -1066266354
+      Waterfall_04_JadeCascade_45: 804079179
+      Waterfall_04_JadeCascade_46: -1189890074
+      Waterfall_04_JadeCascade_47: 1701731559
+      Waterfall_04_JadeCascade_48: -738157304
+      Waterfall_04_JadeCascade_49: 1537333417
+      Waterfall_04_JadeCascade_50: -168908803
+      Waterfall_04_JadeCascade_51: -273657425
+      Waterfall_04_JadeCascade_52: 1489487873
+      Waterfall_04_JadeCascade_53: 927678204
+      Waterfall_04_JadeCascade_54: -437049169
+      Waterfall_04_JadeCascade_55: 1288018478
+      Waterfall_04_JadeCascade_56: 1708075466
+      Waterfall_04_JadeCascade_57: -246911475
+      Waterfall_04_JadeCascade_58: -590096006
+      Waterfall_04_JadeCascade_59: -182785045
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

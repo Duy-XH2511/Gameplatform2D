@@ -43,8 +43,7 @@ public class EnemyAttackState : EnemyState
         if (elapsed < enemy.AttackDuration)
             return;
 
-        stateMachine.ChangeState(
-            enemy.CanSeePlayer() ? enemy.ChaseState : enemy.PatrolState
-        );
+        bool keepChasing = enemy.IsPlayerInAttackRange() || enemy.CanSeePlayer();
+        stateMachine.ChangeState(keepChasing ? enemy.ChaseState : enemy.PatrolState);
     }
 }

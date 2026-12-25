@@ -18,23 +18,34 @@ public static class WeaponChestVerification
 
     public static void VerifySampleScene(Action<bool, string> check)
     {
-        Scene scene = EditorSceneManager.OpenScene("Assets/Scenes/SampleScene.unity", OpenSceneMode.Single);
+        EditorSceneManager.OpenScene("Assets/_Scenes/SampleScene.unity", OpenSceneMode.Single);
         Player player = Object.FindAnyObjectByType<Player>();
-        check(player != null && player.GetComponent(typeof(Player).Assembly.GetType("RestartOnDeath")) != null,
-            "SampleScene Player has the death/retry component.");
-        Type chestType = typeof(WeaponData).Assembly.GetType("WeaponChest");
-        Component chest = (Component)Object.FindAnyObjectByType(chestType);
-        check(chest != null && PrefabUtility.IsPartOfPrefabInstance(chest), "SampleScene contains a linked chest prefab instance.");
-        check(Get(chest, "lootTable") != null && Get(chest, "rewardSpawnPoint") != null,
-            "SampleScene chest has valid loot and spawn references.");
-        check((chest.transform.position - player.transform.position).sqrMagnitude < 9f,
-            "SampleScene chest is placed near the player start.");
-        Transform spawn = (Transform)Get(chest, "rewardSpawnPoint");
+        check(player != null && player.GetComponent<RestartOnDeath>() != null, "SampleScene Player has the death/retry component.");
+        Rect area = new SerializedObject(player.GetComponent<RestartOnDeath>()).FindProperty("playableArea").rectValue;
+        check(area.Contains(player.transform.position), "The player starts inside the playable area.");
+        var chests = Object.FindObjectsByType<WeaponChest>(FindObjectsSortMode.None);
+        check(chests.Length > 0, "SampleScene contains weapon chests.");
+        var defaults = AssetDatabase.LoadAssetAtPath<WeaponLootTable>("Assets/Weapons/Chest/DefaultWeaponLootTable.asset");
+        var books = new HashSet<string>();
+        for (int i = 0; i < 3; i++)
+            if (defaults.TryRoll(0.5f, (i + 0.5f) / 3f, out var reward))
+                books.Add(reward.WeaponId);
+        check(books.SetEquals(new[] { "fire-book", "stone-book", "lightning-book" }),
+            "The default forest chest can roll all three spell books.");
         foreach (TilemapCollider2D collider in Object.FindObjectsByType<TilemapCollider2D>(FindObjectsSortMode.None))
             collider.ProcessTilemapChanges();
         Physics2D.SyncTransforms();
-        RaycastHit2D floor = Physics2D.Raycast(spawn.position, Vector2.down, 2f, LayerMask.GetMask("Ground", "Wall"));
-        check(floor.collider != null, "The sample chest reward spawns over nearby terrain rather than a void.");
+        foreach (var chest in chests)
+        {
+            check(PrefabUtility.IsPartOfPrefabInstance(chest), chest.name + " is a linked prefab instance.");
+            var table = (WeaponLootTable)Get(chest, "lootTable");
+            var spawn = (Transform)Get(chest, "rewardSpawnPoint");
+            check(table != null && table.TryRoll(0f, 0f, out _), chest.name + " can roll a usable reward.");
+            check(spawn != null && area.Contains(chest.transform.position) && area.Contains(spawn.position),
+                chest.name + " and its reward are inside the playable area.");
+            RaycastHit2D floor = Physics2D.Raycast(spawn.position, Vector2.down, 2f, LayerMask.GetMask("Ground", "Wall"));
+            check(floor.collider != null, chest.name + " spawns its reward over nearby terrain.");
+        }
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
     }
 
@@ -62,7 +73,9 @@ public static class WeaponChestVerification
         EditorUtility.SetDirty(table);
         Player player = CreatePlayer(Vector3.zero);
         Component restart = player.gameObject.AddComponent(restartType);
-        Set(restart, "restartDelay", 0.03f);
+        GameObject gameOverCanvas = new GameObject("GameOverCanvas");
+        gameOverCanvas.SetActive(false);
+        Set(restart, "gameOverCanvas", gameOverCanvas);
         CreateChest(chestType, table, Vector3.zero, 0f);
         AssetDatabase.SaveAssets();
         EditorSceneManager.SaveScene(scene, ReloadScene);
@@ -233,13 +246,17 @@ public static class WeaponChestVerification
         check(Open(pending, retryPlayer), "A second chest can be opening at the moment of death.");
         int oldHandle = retryPlayer.gameObject.scene.handle;
         retryPlayer.Health.TakeDamage(999);
+        yield return new WaitForSecondsRealtime(0.1f);
+        check(SceneManager.GetActiveScene().handle == oldHandle && retryPlayer.Health.IsDead,
+            "Death waits for Playagain before resetting chests and rewards.");
+        retryPlayer.GetComponent<RestartOnDeath>().PlayAgain();
         until = Time.realtimeSinceStartup + 5f;
         while (SceneManager.GetActiveScene().handle == oldHandle && Time.realtimeSinceStartup < until) yield return null;
         yield return null;
         Component newChest = (Component)Object.FindAnyObjectByType(chestType);
         Player newPlayer = Object.FindAnyObjectByType<Player>();
         check(SceneManager.GetActiveScene().handle != oldHandle && newPlayer != null && !newPlayer.Health.IsDead,
-            "Death restarts the current scene with a living player.");
+            "Playagain restarts the current scene with a living player.");
         check(retryChest == null && pending == null && oldReward == null && Object.FindObjectsByType<Weapon>(FindObjectsSortMode.None).Length == 0,
             "Retry removes opened chests, pending openings and equipped rewards from the old run.");
         check(newChest != null && State(newChest) == "Closed", "Retry recreates the chest closed rather than persisting its opened state.");
@@ -278,6 +295,7 @@ public static class WeaponChestVerification
         Component chest = instance.GetComponent(typeof(WeaponData).Assembly.GetType("WeaponChest"));
         Player player = CreatePlayer(instance.transform.position);
         Set(chest, "openingDuration", 0f);
+        Set(chest, "rollDuration", 0f);
         Physics2D.SyncTransforms();
         check(Open(chest, player), "The generated chest prefab can open through its configured table.");
         Animator instanceAnimator = instance.GetComponent<Animator>();
@@ -322,6 +340,7 @@ public static class WeaponChestVerification
         Component chest = go.AddComponent(type);
         go.GetComponent<BoxCollider2D>().size = Vector2.one * 2f;
         Set(chest, "lootTable", table); Set(chest, "openingDuration", duration);
+        Set(chest, "rollDuration", 0f);
         Transform spawn = new GameObject("RewardSpawn").transform;
         spawn.SetParent(go.transform, false);
         Set(chest, "rewardSpawnPoint", spawn);

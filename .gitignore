@@ -364,6 +364,17 @@ FodyWeavers.xsd
 # Unity
 # =========================
 
+# Unity Package Manager files are required on a fresh checkout.
+!/Packages/manifest.json
+!/Packages/packages-lock.json
+
+/output/
+/Assets/_Recovery/
+__MACOSX/
+__MACOSX.meta
+.DS_Store
+._*
+
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/

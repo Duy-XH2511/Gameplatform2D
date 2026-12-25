@@ -20,31 +20,24 @@ public class EnemyPatrolState : EnemyState
     {
         base.Update();
 
-        // Sắp rơi khỏi mép
-        if (!enemy.IsGroundAhead())
-        {
-            enemy.StopMovement();
-            enemy.StepBack();
-            enemy.TurnAround();
-            return;
-        }
-
-        // Gặp tường
-        if (enemy.IsWallAhead())
-        {
-            enemy.StopMovement();
-            enemy.TurnAround();
-            return;
-        }
-
-        // Di chuyển
-        enemy.Rb.linearVelocity = new Vector2(enemy.FacingDirection * enemy.MoveSpeed,enemy.Rb.linearVelocity.y);
-
-        // Phát hiện Player
         if (enemy.CanSeePlayer())
         {
+            enemy.StopMovement();
             stateMachine.ChangeState(enemy.ChaseState);
+            return;
         }
+
+        int direction = enemy.FacingDirection;
+        if (!enemy.CanMoveInDirection(direction))
+        {
+            enemy.StopMovement();
+            if (enemy.CanMoveInDirection(-direction))
+                enemy.Flip(-direction);
+
+            return;
+        }
+
+        enemy.Rb.linearVelocity = new Vector2(direction * enemy.MoveSpeed, enemy.Rb.linearVelocity.y);
     }
 
     public override void Exit()

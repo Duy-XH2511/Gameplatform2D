@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 9.715, y: 2.516, z: 0}
-  m_LocalScale: {x: 2.952296, y: 3.229606, z: 1}
+  m_LocalScale: {x: 3.3505151, y: 3.3505151, z: 3.3505151}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -79,7 +79,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.23, y: 0.18}
+  m_Size: {x: 0.18, y: 0.192}
   m_EdgeRadius: 0
 --- !u!212 &2344530761889331258
 SpriteRenderer:
@@ -128,7 +128,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 25
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3315592134070217122, guid: 88cf26f2de91cbf4f8aea25e8a3c0f48, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -174,7 +174,74 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c9e1431e7be3e914390844ae2ff62f95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
-  spellPrefab: {fileID: 320444807326703542, guid: ddc42d25dc15f4741b0d74c12e704ab4, type: 3}
-  heldLocalScale: {x: 6, y: 7.5, z: 1}
+  spellPrefab: {fileID: 0}
+  heldLocalScale: {x: 5.1546392, y: 5.1546392, z: 5.1546392}
+  meleeHeldOffset: {x: 0.75, y: 0.1}
+  primarySkill:
+    skillName: Lightning Beam
+    kind: 3
+    cooldown: 0.5
+    castDuration: 0.7
+    lockMovement: 1
+    windup: 0
+    damage: 1
+    animationName: Weapon_Cast
+    projectilePrefab: {fileID: 0}
+    range: 8
+    useSkillRangeForProjectile: 0
+    radius: 0.55
+    forwardOffset: 1
+    activeDuration: 0.1
+    effectColor: {r: 0.9, g: 0.75, b: 1, a: 1}
+    effectSprite: {fileID: 0}
+    effectPrefab: {fileID: 7677927945747354644, guid: b95892b1533a5cbd86379b5e9e8956e0, type: 3}
+    useEffectPrefabTransform: 0
+    effectPrefabScale: {x: 1, y: 1}
+    effectDuration: 0.5
+    effectSize: {x: 0.8, y: 2}
+    effectRotation: -90
+    summonMotion: 0
+    followTargetUntilImpact: 0
+    snapVisualToGround: 0
+    groundLayers:
+      serializedVersion: 2
+      m_Bits: 64
+    showWarning: 0
+    impactDelay: 0.2
+    dropHeight: 4
+    fallDuration: 0.15
+  secondarySkill:
+    skillName: Lightning Column
+    kind: 1
+    cooldown: 2.8
+    castDuration: 1
+    lockMovement: 1
+    windup: 0.6
+    damage: 2
+    animationName: Weapon_Cast
+    projectilePrefab: {fileID: 0}
+    range: 8
+    useSkillRangeForProjectile: 0
+    radius: 0.85
+    forwardOffset: 1
+    activeDuration: 0.1
+    effectColor: {r: 0.08627451, g: 0.5372549, b: 0.9490196, a: 1}
+    effectSprite: {fileID: 0}
+    effectPrefab: {fileID: 3281942985716590295, guid: 86ccb3a98ec5cd345bf3290196bde6d5, type: 3}
+    useEffectPrefabTransform: 0
+    effectPrefabScale: {x: 1, y: 1}
+    effectDuration: 1.9
+    effectSize: {x: 2, y: 0.7}
+    effectRotation: -90
+    summonMotion: 1
+    followTargetUntilImpact: 1
+    snapVisualToGround: 1
+    groundLayers:
+      serializedVersion: 2
+      m_Bits: 64
+    showWarning: 0
+    impactDelay: 0.9
+    dropHeight: 4
+    fallDuration: 0.15
   idleAnimationName: Weapon_Idle
   castAnimationName: Weapon_Cast

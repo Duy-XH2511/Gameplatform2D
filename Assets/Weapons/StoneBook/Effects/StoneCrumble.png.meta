@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 8b853cbb3d295e9a82927abc8f7dc0bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 25968093958695758
+    second: StoneCrumble_00
+  - first:
+      213: 26106264904685143
+    second: StoneCrumble_01
+  - first:
+      213: 24745728873339811
+    second: StoneCrumble_02
+  - first:
+      213: 27007616686048705
+    second: StoneCrumble_03
+  - first:
+      213: 26416675648628150
+    second: StoneCrumble_04
+  - first:
+      213: 25391412450911802
+    second: StoneCrumble_05
+  - first:
+      213: 22614690503644475
+    second: StoneCrumble_06
+  - first:
+      213: 25530778069665153
+    second: StoneCrumble_07
+  - first:
+      213: 25662021574682728
+    second: StoneCrumble_08
+  - first:
+      213: 25751836176484676
+    second: StoneCrumble_09
+  - first:
+      213: 24631940177545319
+    second: StoneCrumble_10
+  - first:
+      213: 26911446195474008
+    second: StoneCrumble_11
+  - first:
+      213: 26455986094975844
+    second: StoneCrumble_12
+  - first:
+      213: 26805833999869078
+    second: StoneCrumble_13
+  - first:
+      213: 25930604244601018
+    second: StoneCrumble_14
+  - first:
+      213: 22779325924554207
+    second: StoneCrumble_15
+  - first:
+      213: 25621833618169058
+    second: StoneCrumble_16
+  - first:
+      213: 26987555031398155
+    second: StoneCrumble_17
+  - first:
+      213: 23815599677839728
+    second: StoneCrumble_18
+  - first:
+      213: 25785371375428526
+    second: StoneCrumble_19
+  - first:
+      213: 26739300495660192
+    second: StoneCrumble_20
+  - first:
+      213: 25840719945728914
+    second: StoneCrumble_21
+  - first:
+      213: 24506644169174084
+    second: StoneCrumble_22
+  - first:
+      213: 25086255982201430
+    second: StoneCrumble_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.398058252}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StoneCrumble_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eebe607d8415c000800000000000000
+      internalID: 25968093958695758
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_01
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57560e7682bf5c000800000000000000
+      internalID: 26106264904685143
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_02
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31b34fb1bea57000800000000000000
+      internalID: 24745728873339811
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_03
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c145cdc648f35f000800000000000000
+      internalID: 27007616686048705
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_04
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e52e98d3d95d000800000000000000
+      internalID: 26416675648628150
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_05
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a667be75a355a000800000000000000
+      internalID: 25391412450911802
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_06
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 309
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd52cf2f05750000800000000000000
+      internalID: 22614690503644475
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8185ae7d1bb45a000800000000000000
+      internalID: 25530778069665153
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_08
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68682d00792b5b000800000000000000
+      internalID: 25662021574682728
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_09
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44099d97287d5b000800000000000000
+      internalID: 25751836176484676
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_10
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6748697c9e8257000800000000000000
+      internalID: 24631940177545319
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_11
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588edf56d19b5f000800000000000000
+      internalID: 26911446195474008
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_12
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ab5f4594fd5d000800000000000000
+      internalID: 26455986094975844
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_13
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 206
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96647895c33b5f000800000000000000
+      internalID: 26805833999869078
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba88cf46bf1f5c000800000000000000
+      internalID: 25930604244601018
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_15
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb5f41daded50000800000000000000
+      internalID: 22779325924554207
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_16
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21c4e03ec065b000800000000000000
+      internalID: 25621833618169058
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_17
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb700cf09e15f000800000000000000
+      internalID: 26987555031398155
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_18
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7019e966299c54000800000000000000
+      internalID: 23815599677839728
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_19
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee33b9da89b5b000800000000000000
+      internalID: 25785371375428526
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_20
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 103
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a014968b40ff5e000800000000000000
+      internalID: 26739300495660192
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92031b75ffcd5b000800000000000000
+      internalID: 25840719945728914
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_22
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442c57bca91057000800000000000000
+      internalID: 24506644169174084
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneCrumble_23
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 0
+        width: 158
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.398058252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564a9020d11f59000800000000000000
+      internalID: 25086255982201430
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StoneCrumble_00: 25968093958695758
+      StoneCrumble_01: 26106264904685143
+      StoneCrumble_02: 24745728873339811
+      StoneCrumble_03: 27007616686048705
+      StoneCrumble_04: 26416675648628150
+      StoneCrumble_05: 25391412450911802
+      StoneCrumble_06: 22614690503644475
+      StoneCrumble_07: 25530778069665153
+      StoneCrumble_08: 25662021574682728
+      StoneCrumble_09: 25751836176484676
+      StoneCrumble_10: 24631940177545319
+      StoneCrumble_11: 26911446195474008
+      StoneCrumble_12: 26455986094975844
+      StoneCrumble_13: 26805833999869078
+      StoneCrumble_14: 25930604244601018
+      StoneCrumble_15: 22779325924554207
+      StoneCrumble_16: 25621833618169058
+      StoneCrumble_17: 26987555031398155
+      StoneCrumble_18: 23815599677839728
+      StoneCrumble_19: 25785371375428526
+      StoneCrumble_20: 26739300495660192
+      StoneCrumble_21: 25840719945728914
+      StoneCrumble_22: 24506644169174084
+      StoneCrumble_23: 25086255982201430
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

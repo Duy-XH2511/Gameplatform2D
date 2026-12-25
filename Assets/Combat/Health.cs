@@ -16,9 +16,24 @@ public sealed class Health : MonoBehaviour
 
     private void Awake()
     {
-        pool = new HealthPool(Mathf.Max(1, maxHealth));
+        InitializePool(Mathf.Max(1, maxHealth), Mathf.Max(1, maxHealth));
+    }
+
+    private void InitializePool(int maximum, int current)
+    {
+        pool = new HealthPool(maximum);
+        pool.TakeDamage(maximum - current);
         pool.Changed += (current, maximum) => Changed?.Invoke(current, maximum);
         pool.Died += () => Died?.Invoke();
+    }
+
+    public void Restore(int current, int maximum)
+    {
+        if (maximum < 1 || current < 1 || current > maximum)
+            throw new ArgumentOutOfRangeException(nameof(current), "Only living, valid health can be transferred.");
+        maxHealth = maximum;
+        InitializePool(maximum, current);
+        Changed?.Invoke(pool.CurrentHealth, pool.MaxHealth);
     }
 
     private void OnValidate()

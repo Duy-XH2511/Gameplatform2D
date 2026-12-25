@@ -47,6 +47,16 @@
                     "priority": 0
                 },
                 {
+                    "name": "SecondaryAttack",
+                    "type": "Button",
+                    "id": "ab29f83c-c276-4ff9-a66e-b67cfb47110b",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
                     "name": "Pick weapon",
                     "type": "Button",
                     "id": "c77c525b-56d7-4b63-98e3-63a74d824523",
@@ -164,7 +174,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard",
-                    "action": "Attack",
+                    "action": "SecondaryAttack",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

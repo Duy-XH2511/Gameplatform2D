@@ -15,5 +15,5 @@ MonoBehaviour:
   weaponId: lightning-book
   displayName: LightningBook
   icon: {fileID: -3315592134070217122, guid: 88cf26f2de91cbf4f8aea25e8a3c0f48, type: 3}
-  rarity: 2
+  rarity: 0
   weaponPrefab: {fileID: 4210079644600891454, guid: ed2254f9edd300b4a9d5c05b462137ed, type: 3}

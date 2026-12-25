@@ -24,7 +24,7 @@ public class PlayerFallState : PlayerState
 
         player.Flip(xInput);
 
-        player.Rb.linearVelocity = new Vector2(xInput * player.MoveSpeed,player.Rb.linearVelocity.y);
+        player.SetInstantHorizontalMovement(xInput);
 
         // Kiểm tra chạm đất
         if (player.IsGrounded())

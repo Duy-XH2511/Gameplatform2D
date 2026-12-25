@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: 554992ea98f3593ab4ac5fa99db12bec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 25387910716558573
+    second: FireColumnDownburst_00
+  - first:
+      213: 24334632790429382
+    second: FireColumnDownburst_01
+  - first:
+      213: 24397744733751744
+    second: FireColumnDownburst_02
+  - first:
+      213: 24386459731781129
+    second: FireColumnDownburst_03
+  - first:
+      213: 26439418168188941
+    second: FireColumnDownburst_04
+  - first:
+      213: 24576993387023375
+    second: FireColumnDownburst_05
+  - first:
+      213: 26890988314440220
+    second: FireColumnDownburst_06
+  - first:
+      213: 23725740811269367
+    second: FireColumnDownburst_07
+  - first:
+      213: 24613530345423191
+    second: FireColumnDownburst_08
+  - first:
+      213: 25232471765083842
+    second: FireColumnDownburst_09
+  - first:
+      213: 22791277368998275
+    second: FireColumnDownburst_10
+  - first:
+      213: 25098397046040463
+    second: FireColumnDownburst_11
+  - first:
+      213: 26962627610536965
+    second: FireColumnDownburst_12
+  - first:
+      213: 26702446868271593
+    second: FireColumnDownburst_13
+  - first:
+      213: 22909744379492195
+    second: FireColumnDownburst_14
+  - first:
+      213: 25957791675774340
+    second: FireColumnDownburst_15
+  - first:
+      213: 25689059887024137
+    second: FireColumnDownburst_16
+  - first:
+      213: 23823861327935743
+    second: FireColumnDownburst_17
+  - first:
+      213: 24663801972154317
+    second: FireColumnDownburst_18
+  - first:
+      213: 23567574262560047
+    second: FireColumnDownburst_19
+  - first:
+      213: 24837351659209001
+    second: FireColumnDownburst_20
+  - first:
+      213: 25846728388182699
+    second: FireColumnDownburst_21
+  - first:
+      213: 26231524258074397
+    second: FireColumnDownburst_22
+  - first:
+      213: 25346006523840206
+    second: FireColumnDownburst_23
+  - first:
+      213: 22759522210347176
+    second: FireColumnDownburst_24
+  - first:
+      213: 25773681913436910
+    second: FireColumnDownburst_25
+  - first:
+      213: 22877691022679238
+    second: FireColumnDownburst_26
+  - first:
+      213: 25488776318082614
+    second: FireColumnDownburst_27
+  - first:
+      213: 25812072094921961
+    second: FireColumnDownburst_28
+  - first:
+      213: 22719569175138338
+    second: FireColumnDownburst_29
+  - first:
+      213: 24921388487672175
+    second: FireColumnDownburst_30
+  - first:
+      213: 23537365018384436
+    second: FireColumnDownburst_31
+  - first:
+      213: 25598711966047814
+    second: FireColumnDownburst_32
+  - first:
+      213: 24774112352857203
+    second: FireColumnDownburst_33
+  - first:
+      213: 26383543033540721
+    second: FireColumnDownburst_34
+  - first:
+      213: 26790523891214324
+    second: FireColumnDownburst_35
+  - first:
+      213: 26742529044447428
+    second: FireColumnDownburst_36
+  - first:
+      213: 23021513327969543
+    second: FireColumnDownburst_37
+  - first:
+      213: 23990723846495600
+    second: FireColumnDownburst_38
+  - first:
+      213: 24292162787055746
+    second: FireColumnDownburst_39
+  - first:
+      213: 25104755352045856
+    second: FireColumnDownburst_40
+  - first:
+      213: 24443120801690934
+    second: FireColumnDownburst_41
+  - first:
+      213: 23582681271191191
+    second: FireColumnDownburst_42
+  - first:
+      213: 25186055724379798
+    second: FireColumnDownburst_43
+  - first:
+      213: 23151721666821957
+    second: FireColumnDownburst_44
+  - first:
+      213: 24479668882351504
+    second: FireColumnDownburst_45
+  - first:
+      213: 24888203689979002
+    second: FireColumnDownburst_46
+  - first:
+      213: 26882842353916073
+    second: FireColumnDownburst_47
+  - first:
+      213: 24610547321421189
+    second: FireColumnDownburst_48
+  - first:
+      213: 22722252789595542
+    second: FireColumnDownburst_49
+  - first:
+      213: 24022691989839103
+    second: FireColumnDownburst_50
+  - first:
+      213: 22692866283395293
+    second: FireColumnDownburst_51
+  - first:
+      213: 26719588803742115
+    second: FireColumnDownburst_52
+  - first:
+      213: 24990516155887633
+    second: FireColumnDownburst_53
+  - first:
+      213: 26436508521519961
+    second: FireColumnDownburst_54
+  - first:
+      213: 25836836541978299
+    second: FireColumnDownburst_55
+  - first:
+      213: 24520609598795591
+    second: FireColumnDownburst_56
+  - first:
+      213: 26279224364835996
+    second: FireColumnDownburst_57
+  - first:
+      213: 25208587602057360
+    second: FireColumnDownburst_58
+  - first:
+      213: 24839438201087089
+    second: FireColumnDownburst_59
+  - first:
+      213: 23090817586719226
+    second: FireColumnDownburst_60
+  - first:
+      213: 23395424815031697
+    second: FireColumnDownburst_61
+  - first:
+      213: 24339099339213696
+    second: FireColumnDownburst_62
+  - first:
+      213: 25213060698329403
+    second: FireColumnDownburst_63
+  - first:
+      213: 25343532382001027
+    second: FireColumnDownburst_64
+  - first:
+      213: 26077589211108232
+    second: FireColumnDownburst_65
+  - first:
+      213: 25914521968425626
+    second: FireColumnDownburst_66
+  - first:
+      213: 23028486988342401
+    second: FireColumnDownburst_67
+  - first:
+      213: 26899272836270499
+    second: FireColumnDownburst_68
+  - first:
+      213: 26898200510404042
+    second: FireColumnDownburst_69
+  - first:
+      213: 25955583333952509
+    second: FireColumnDownburst_70
+  - first:
+      213: 26399256252334426
+    second: FireColumnDownburst_71
+  - first:
+      213: 25450344747892305
+    second: FireColumnDownburst_72
+  - first:
+      213: 22782302712333708
+    second: FireColumnDownburst_73
+  - first:
+      213: 22522344509822340
+    second: FireColumnDownburst_74
+  - first:
+      213: 24424108653718131
+    second: FireColumnDownburst_75
+  - first:
+      213: 25869288302730667
+    second: FireColumnDownburst_76
+  - first:
+      213: 23021965180645909
+    second: FireColumnDownburst_77
+  - first:
+      213: 25565670297803166
+    second: FireColumnDownburst_78
+  - first:
+      213: 23085365840723560
+    second: FireColumnDownburst_79
+  - first:
+      213: 22921958041343115
+    second: FireColumnDownburst_80
+  - first:
+      213: 26424092276374312
+    second: FireColumnDownburst_81
+  - first:
+      213: 25841147043857649
+    second: FireColumnDownburst_82
+  - first:
+      213: 25772590225211366
+    second: FireColumnDownburst_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.141025641}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FireColumnDownburst_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8cd9972b325a000800000000000000
+      internalID: 25387910716558573
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_01
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68e3637387456000800000000000000
+      internalID: 24334632790429382
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_02
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0092d9c9ead56000800000000000000
+      internalID: 24397744733751744
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_03
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0966a41d5ba356000800000000000000
+      internalID: 24386459731781129
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_04
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da0fbbf82ee5d000800000000000000
+      internalID: 26439418168188941
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_05
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0c7b30a55057000800000000000000
+      internalID: 24576993387023375
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_06
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 3432
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c32241e36895f000800000000000000
+      internalID: 26890988314440220
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b416816f4a54000800000000000000
+      internalID: 23725740811269367
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_08
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5741e81ce07157000800000000000000
+      internalID: 24613530345423191
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_09
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e65ca4cca459000800000000000000
+      internalID: 25232471765083842
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_10
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83798ec78bf850000800000000000000
+      internalID: 22791277368998275
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_11
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f675cf0db2a59000800000000000000
+      internalID: 25098397046040463
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_12
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05eceff05dca5f000800000000000000
+      internalID: 26962627610536965
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_13
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 3120
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99137e4bbdd5e000800000000000000
+      internalID: 26702446868271593
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6377a2874a6451000800000000000000
+      internalID: 22909744379492195
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_15
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f5fc5779385c000800000000000000
+      internalID: 25957791675774340
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_16
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09082e5910445b000800000000000000
+      internalID: 25689059887024137
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_17
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff38a1f7aca354000800000000000000
+      internalID: 23823861327935743
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_18
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5f5ce3989f57000800000000000000
+      internalID: 24663801972154317
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_19
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f35237c95ba53000800000000000000
+      internalID: 23567574262560047
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_20
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 2808
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2901cf92703d58000800000000000000
+      internalID: 24837351659209001
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab022f6876d35b000800000000000000
+      internalID: 25846728388182699
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_22
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcf51ad6e315d000800000000000000
+      internalID: 26231524258074397
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0654030f0c5a000800000000000000
+      internalID: 25346006523840206
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_24
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f89a34aadb50000800000000000000
+      internalID: 22759522210347176
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_25
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1a01f306915b000800000000000000
+      internalID: 25773681913436910
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_26
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61cb086234751000800000000000000
+      internalID: 22877691022679238
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_27
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 2496
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36de3232e88d5a000800000000000000
+      internalID: 25488776318082614
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e974225cf1b35b000800000000000000
+      internalID: 25812072094921961
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225022ea53b750000800000000000000
+      internalID: 22719569175138338
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_30
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f011eecde8958000800000000000000
+      internalID: 24921388487672175
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_31
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3498ded81b9f53000800000000000000
+      internalID: 23537365018384436
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_32
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469e7195e4f15a000800000000000000
+      internalID: 25598711966047814
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_33
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ec6a86ec0358000800000000000000
+      internalID: 24774112352857203
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_34
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 2184
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71306e4eb1bb5d000800000000000000
+      internalID: 26383543033540721
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e7e1ebd62d5f000800000000000000
+      internalID: 26790523891214324
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_36
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c400174030025f000800000000000000
+      internalID: 26742529044447428
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_37
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07051bc4f1c951000800000000000000
+      internalID: 23021513327969543
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_38
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705dc6ac6f3b55000800000000000000
+      internalID: 23990723846495600
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8298bfe5974d56000800000000000000
+      internalID: 24292162787055746
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_40
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2089ee58a43059000800000000000000
+      internalID: 25104755352045856
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_41
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1872
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3635968ce3d656000800000000000000
+      internalID: 24443120801690934
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974605dc52c853000800000000000000
+      internalID: 23582681271191191
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_43
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96aebe90957a59000800000000000000
+      internalID: 25186055724379798
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_44
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bfe3415e4052000800000000000000
+      internalID: 23151721666821957
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_45
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a5f30f21f856000800000000000000
+      internalID: 24479668882351504
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_46
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aec097cb06b58000800000000000000
+      internalID: 24888203689979002
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_47
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d80e7dcd815f000800000000000000
+      internalID: 26882842353916073
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_48
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1560
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853dd292296f57000800000000000000
+      internalID: 24610547321421189
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963d05bec4b950000800000000000000
+      internalID: 22722252789595542
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_50
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5c9ad6825855000800000000000000
+      internalID: 24022691989839103
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_51
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd8c1a90a9f50000800000000000000
+      internalID: 22692866283395293
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_52
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a309310f53ed5e000800000000000000
+      internalID: 26719588803742115
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_53
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b039f6bdc858000800000000000000
+      internalID: 24990516155887633
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_54
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59db864bddeb5d000800000000000000
+      internalID: 26436508521519961
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_55
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1248
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb56344877ca5b000800000000000000
+      internalID: 25836836541978299
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47efcf505d1d57000800000000000000
+      internalID: 24520609598795591
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_57
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c243db9d05c5d000800000000000000
+      internalID: 26279224364835996
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_58
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90584fad138f59000800000000000000
+      internalID: 25208587602057360
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_59
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71646562563f58000800000000000000
+      internalID: 24839438201087089
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_60
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa69d4ebf90852000800000000000000
+      internalID: 23090817586719226
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_61
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912578d1031e53000800000000000000
+      internalID: 23395424815031697
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_62
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 936
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804b442a487856000800000000000000
+      internalID: 24339099339213696
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd19f26259359000800000000000000
+      internalID: 25213060698329403
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_64
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8397fbf4ce095a000800000000000000
+      internalID: 25343532382001027
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_65
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d386e16da55c000800000000000000
+      internalID: 26077589211108232
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_66
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aba73d41e115c000800000000000000
+      internalID: 25914521968425626
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_67
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a4a77249d051000800000000000000
+      internalID: 23028486988342401
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_68
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3491f02bf905f000800000000000000
+      internalID: 26899272836270499
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_69
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 624
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca158556c58f5f000800000000000000
+      internalID: 26898200510404042
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeb8e2c77365c000800000000000000
+      internalID: 25955583333952509
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_71
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4141d3fbc95d000800000000000000
+      internalID: 26399256252334426
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_72
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fe1b26f46a5a000800000000000000
+      internalID: 25450344747892305
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_73
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c85553462f050000800000000000000
+      internalID: 22782302712333708
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_74
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845504f8f30350000800000000000000
+      internalID: 22522344509822340
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_75
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aa42f098c556000800000000000000
+      internalID: 24424108653718131
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_76
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 312
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5de00bfbe75b000800000000000000
+      internalID: 25869288302730667
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b29ff85aca51000800000000000000
+      internalID: 23021965180645909
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_78
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e998b78d7d35a000800000000000000
+      internalID: 25565670297803166
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_79
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683e7296040452000800000000000000
+      internalID: 23085365840723560
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_80
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b549c3e666f51000800000000000000
+      internalID: 22921958041343115
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_81
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283ba56992e05d000800000000000000
+      internalID: 26424092276374312
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_82
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14423e662ce5b000800000000000000
+      internalID: 25841147043857649
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireColumnDownburst_83
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 224
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.141025641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bf50c508905b000800000000000000
+      internalID: 25772590225211366
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FireColumnDownburst_00: 25387910716558573
+      FireColumnDownburst_01: 24334632790429382
+      FireColumnDownburst_02: 24397744733751744
+      FireColumnDownburst_03: 24386459731781129
+      FireColumnDownburst_04: 26439418168188941
+      FireColumnDownburst_05: 24576993387023375
+      FireColumnDownburst_06: 26890988314440220
+      FireColumnDownburst_07: 23725740811269367
+      FireColumnDownburst_08: 24613530345423191
+      FireColumnDownburst_09: 25232471765083842
+      FireColumnDownburst_10: 22791277368998275
+      FireColumnDownburst_11: 25098397046040463
+      FireColumnDownburst_12: 26962627610536965
+      FireColumnDownburst_13: 26702446868271593
+      FireColumnDownburst_14: 22909744379492195
+      FireColumnDownburst_15: 25957791675774340
+      FireColumnDownburst_16: 25689059887024137
+      FireColumnDownburst_17: 23823861327935743
+      FireColumnDownburst_18: 24663801972154317
+      FireColumnDownburst_19: 23567574262560047
+      FireColumnDownburst_20: 24837351659209001
+      FireColumnDownburst_21: 25846728388182699
+      FireColumnDownburst_22: 26231524258074397
+      FireColumnDownburst_23: 25346006523840206
+      FireColumnDownburst_24: 22759522210347176
+      FireColumnDownburst_25: 25773681913436910
+      FireColumnDownburst_26: 22877691022679238
+      FireColumnDownburst_27: 25488776318082614
+      FireColumnDownburst_28: 25812072094921961
+      FireColumnDownburst_29: 22719569175138338
+      FireColumnDownburst_30: 24921388487672175
+      FireColumnDownburst_31: 23537365018384436
+      FireColumnDownburst_32: 25598711966047814
+      FireColumnDownburst_33: 24774112352857203
+      FireColumnDownburst_34: 26383543033540721
+      FireColumnDownburst_35: 26790523891214324
+      FireColumnDownburst_36: 26742529044447428
+      FireColumnDownburst_37: 23021513327969543
+      FireColumnDownburst_38: 23990723846495600
+      FireColumnDownburst_39: 24292162787055746
+      FireColumnDownburst_40: 25104755352045856
+      FireColumnDownburst_41: 24443120801690934
+      FireColumnDownburst_42: 23582681271191191
+      FireColumnDownburst_43: 25186055724379798
+      FireColumnDownburst_44: 23151721666821957
+      FireColumnDownburst_45: 24479668882351504
+      FireColumnDownburst_46: 24888203689979002
+      FireColumnDownburst_47: 26882842353916073
+      FireColumnDownburst_48: 24610547321421189
+      FireColumnDownburst_49: 22722252789595542
+      FireColumnDownburst_50: 24022691989839103
+      FireColumnDownburst_51: 22692866283395293
+      FireColumnDownburst_52: 26719588803742115
+      FireColumnDownburst_53: 24990516155887633
+      FireColumnDownburst_54: 26436508521519961
+      FireColumnDownburst_55: 25836836541978299
+      FireColumnDownburst_56: 24520609598795591
+      FireColumnDownburst_57: 26279224364835996
+      FireColumnDownburst_58: 25208587602057360
+      FireColumnDownburst_59: 24839438201087089
+      FireColumnDownburst_60: 23090817586719226
+      FireColumnDownburst_61: 23395424815031697
+      FireColumnDownburst_62: 24339099339213696
+      FireColumnDownburst_63: 25213060698329403
+      FireColumnDownburst_64: 25343532382001027
+      FireColumnDownburst_65: 26077589211108232
+      FireColumnDownburst_66: 25914521968425626
+      FireColumnDownburst_67: 23028486988342401
+      FireColumnDownburst_68: 26899272836270499
+      FireColumnDownburst_69: 26898200510404042
+      FireColumnDownburst_70: 25955583333952509
+      FireColumnDownburst_71: 26399256252334426
+      FireColumnDownburst_72: 25450344747892305
+      FireColumnDownburst_73: 22782302712333708
+      FireColumnDownburst_74: 22522344509822340
+      FireColumnDownburst_75: 24424108653718131
+      FireColumnDownburst_76: 25869288302730667
+      FireColumnDownburst_77: 23021965180645909
+      FireColumnDownburst_78: 25565670297803166
+      FireColumnDownburst_79: 23085365840723560
+      FireColumnDownburst_80: 22921958041343115
+      FireColumnDownburst_81: 26424092276374312
+      FireColumnDownburst_82: 25841147043857649
+      FireColumnDownburst_83: 25772590225211366
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

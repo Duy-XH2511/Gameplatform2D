@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: bbb2204a75815fa59a00d997be31f774
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 24467079123875288
+    second: LightningBeam_00
+  - first:
+      213: 26920264588098833
+    second: LightningBeam_01
+  - first:
+      213: 26529526337651272
+    second: LightningBeam_02
+  - first:
+      213: 25236709284977504
+    second: LightningBeam_03
+  - first:
+      213: 26427629247498123
+    second: LightningBeam_04
+  - first:
+      213: 26364416327643251
+    second: LightningBeam_05
+  - first:
+      213: 23429031056741172
+    second: LightningBeam_06
+  - first:
+      213: 26189167979526485
+    second: LightningBeam_07
+  - first:
+      213: 26202518161387952
+    second: LightningBeam_08
+  - first:
+      213: 23138996646170826
+    second: LightningBeam_09
+  - first:
+      213: 26789025129718734
+    second: LightningBeam_10
+  - first:
+      213: 26316905705165694
+    second: LightningBeam_11
+  - first:
+      213: 22532313794185321
+    second: LightningBeam_12
+  - first:
+      213: 23726416729431754
+    second: LightningBeam_13
+  - first:
+      213: 23052131459603474
+    second: LightningBeam_14
+  - first:
+      213: 22867723805161802
+    second: LightningBeam_15
+  - first:
+      213: 26083677944941738
+    second: LightningBeam_16
+  - first:
+      213: 26496809996219066
+    second: LightningBeam_17
+  - first:
+      213: 25267155132918145
+    second: LightningBeam_18
+  - first:
+      213: 22979353472253730
+    second: LightningBeam_19
+  - first:
+      213: 25548509453407880
+    second: LightningBeam_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.239130435, y: 0.5}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightningBeam_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b5dec7adec56000800000000000000
+      internalID: 24467079123875288
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_01
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117d0888d6a35f000800000000000000
+      internalID: 26920264588098833
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_02
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48426ab176405e000800000000000000
+      internalID: 26529526337651272
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_03
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601b3b44a7a859000800000000000000
+      internalID: 25236709284977504
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_04
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b878dedc9e35d000800000000000000
+      internalID: 26427629247498123
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_05
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7370eb054caa5d000800000000000000
+      internalID: 26364416327643251
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_06
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 448
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34939161943c53000800000000000000
+      internalID: 23429031056741172
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f961d6e80a5d000800000000000000
+      internalID: 26189167979526485
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_08
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f13a2b0d175d000800000000000000
+      internalID: 26202518161387952
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_09
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad08d7bcb3452000800000000000000
+      internalID: 23138996646170826
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_10
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce63bcf6792c5f000800000000000000
+      internalID: 26789025129718734
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_11
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed32418167f5d000800000000000000
+      internalID: 26316905705165694
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_12
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6988ab1f050d50000800000000000000
+      internalID: 22532313794185321
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_13
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 224
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5ef3e00c4b54000800000000000000
+      internalID: 23726416729431754
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121cf79acae551000800000000000000
+      internalID: 23052131459603474
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_15
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a793ada123e51000800000000000000
+      internalID: 22867723805161802
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_16
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0c5886f7aa5c000800000000000000
+      internalID: 26083677944941738
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_17
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba728153b5225e000800000000000000
+      internalID: 26496809996219066
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_18
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a92efe57c459000800000000000000
+      internalID: 25267155132918145
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_19
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bfe1a899a351000800000000000000
+      internalID: 22979353472253730
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBeam_20
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 0
+        width: 368
+        height: 224
+      alignment: 9
+      pivot: {x: 0.239130435, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d682e63bc45a000800000000000000
+      internalID: 25548509453407880
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LightningBeam_00: 24467079123875288
+      LightningBeam_01: 26920264588098833
+      LightningBeam_02: 26529526337651272
+      LightningBeam_03: 25236709284977504
+      LightningBeam_04: 26427629247498123
+      LightningBeam_05: 26364416327643251
+      LightningBeam_06: 23429031056741172
+      LightningBeam_07: 26189167979526485
+      LightningBeam_08: 26202518161387952
+      LightningBeam_09: 23138996646170826
+      LightningBeam_10: 26789025129718734
+      LightningBeam_11: 26316905705165694
+      LightningBeam_12: 22532313794185321
+      LightningBeam_13: 23726416729431754
+      LightningBeam_14: 23052131459603474
+      LightningBeam_15: 22867723805161802
+      LightningBeam_16: 26083677944941738
+      LightningBeam_17: 26496809996219066
+      LightningBeam_18: 25267155132918145
+      LightningBeam_19: 22979353472253730
+      LightningBeam_20: 25548509453407880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

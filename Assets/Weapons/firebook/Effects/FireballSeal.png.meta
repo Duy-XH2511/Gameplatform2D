@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: db851286813858a685179403c1ae8266
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 23549382095657316
+    second: FireballSeal_00
+  - first:
+      213: 26742875479226661
+    second: FireballSeal_01
+  - first:
+      213: 24796771802592530
+    second: FireballSeal_02
+  - first:
+      213: 24016127576998340
+    second: FireballSeal_03
+  - first:
+      213: 26801464494394960
+    second: FireballSeal_04
+  - first:
+      213: 26081081833816813
+    second: FireballSeal_05
+  - first:
+      213: 26482603867602765
+    second: FireballSeal_06
+  - first:
+      213: 26177005277534948
+    second: FireballSeal_07
+  - first:
+      213: 24354413211571385
+    second: FireballSeal_08
+  - first:
+      213: 23024912757721732
+    second: FireballSeal_09
+  - first:
+      213: 26218880169202756
+    second: FireballSeal_10
+  - first:
+      213: 24729985437373109
+    second: FireballSeal_11
+  - first:
+      213: 25296468497892693
+    second: FireballSeal_12
+  - first:
+      213: 22577735627430689
+    second: FireballSeal_13
+  - first:
+      213: 24204616532406736
+    second: FireballSeal_14
+  - first:
+      213: 23001318114945075
+    second: FireballSeal_15
+  - first:
+      213: 24277625573079416
+    second: FireballSeal_16
+  - first:
+      213: 26410582781879404
+    second: FireballSeal_17
+  - first:
+      213: 25844796942509910
+    second: FireballSeal_18
+  - first:
+      213: 27020695800079082
+    second: FireballSeal_19
+  - first:
+      213: 25367551894526083
+    second: FireballSeal_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.15, y: 0.583333333}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FireballSeal_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d97dca09aa53000800000000000000
+      internalID: 23549382095657316
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_01
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253936e980025f000800000000000000
+      internalID: 26742875479226661
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_02
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b5de56881858000800000000000000
+      internalID: 24796771802592530
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_03
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4811b718a5255000800000000000000
+      internalID: 24016127576998340
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_04
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500ea63aca375f000800000000000000
+      internalID: 26801464494394960
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_05
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0210129ba85c000800000000000000
+      internalID: 26081081833816813
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_06
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 288
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7f41b4c9155e000800000000000000
+      internalID: 26482603867602765
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dad9fcd8ff5c000800000000000000
+      internalID: 26177005277534948
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_08
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95430b4358656000800000000000000
+      internalID: 24354413211571385
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_09
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848ae84109cd51000800000000000000
+      internalID: 23024912757721732
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_10
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d4e4beee255d000800000000000000
+      internalID: 26218880169202756
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_11
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5924b6dcadb57000800000000000000
+      internalID: 24729985437373109
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_12
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5585e30a01df59000800000000000000
+      internalID: 25296468497892693
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_13
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 144
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dbe7b7543650000800000000000000
+      internalID: 22577735627430689
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b15672f8fd55000800000000000000
+      internalID: 24204616532406736
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_15
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33689bb393b751000800000000000000
+      internalID: 23001318114945075
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_16
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f945305f4056000800000000000000
+      internalID: 24277625573079416
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_17
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6406fd48d45d000800000000000000
+      internalID: 26410582781879404
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_18
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e70cb5b4d15b000800000000000000
+      internalID: 25844796942509910
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_19
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea62bffe2dff5f000800000000000000
+      internalID: 27020695800079082
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballSeal_20
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 360
+        height: 144
+      alignment: 9
+      pivot: {x: 0.15, y: 0.583333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83987e6fa71f5a000800000000000000
+      internalID: 25367551894526083
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65ed9f39b050de9431b2967d5da0edab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FireballSeal_00: 23549382095657316
+      FireballSeal_01: 26742875479226661
+      FireballSeal_02: 24796771802592530
+      FireballSeal_03: 24016127576998340
+      FireballSeal_04: 26801464494394960
+      FireballSeal_05: 26081081833816813
+      FireballSeal_06: 26482603867602765
+      FireballSeal_07: 26177005277534948
+      FireballSeal_08: 24354413211571385
+      FireballSeal_09: 23024912757721732
+      FireballSeal_10: 26218880169202756
+      FireballSeal_11: 24729985437373109
+      FireballSeal_12: 25296468497892693
+      FireballSeal_13: 22577735627430689
+      FireballSeal_14: 24204616532406736
+      FireballSeal_15: 23001318114945075
+      FireballSeal_16: 24277625573079416
+      FireballSeal_17: 26410582781879404
+      FireballSeal_18: 25844796942509910
+      FireballSeal_19: 27020695800079082
+      FireballSeal_20: 25367551894526083
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

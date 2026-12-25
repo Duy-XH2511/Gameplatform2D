@@ -62,6 +62,25 @@ try
     Check(cooldown.Remaining == 0f, "Cooldown must clamp to zero.");
     Check(cooldown.TryStart(true, false), "Cast must become available after cooldown.");
 
+    var skillsType = typeof(Program).Assembly.GetType("WeaponSkillCooldowns");
+    Check(skillsType != null, "Two weapon skills need independent cooldowns and one casting lock.");
+    dynamic skills = Activator.CreateInstance(skillsType!)!;
+    Check(!skills.TryStart(-1, 1f, 1f) && !skills.TryStart(2, 1f, 1f), "Invalid skill slots must be rejected.");
+    Check(skills.TryStart(1, 2f, 0.5f), "Secondary can start immediately.");
+    Check(!skills.TryStart(0, 0f, 0f), "Secondary casting must block primary even with zero cooldown.");
+    Check(skills.GetRemaining(0) == 0f && skills.GetRemaining(1) == 2f, "Slots have separate cooldowns.");
+    skills.Tick(-1f);
+    Check(skills.GetRemaining(1) == 2f, "Negative elapsed time cannot change skill cooldowns.");
+    skills.Tick(0.5f);
+    Check(skills.TryStart(0, 0.1f, 0.5f), "Primary becomes usable after secondary finishes casting.");
+    skills.Tick(0.2f);
+    Check(!skills.TryStart(0, 0f, 0f), "Cooldown expiration cannot end the casting lock early.");
+    skills.CancelCast();
+    Check(skills.GetRemaining(1) > 1f, "Cancelling a cast preserves existing cooldowns.");
+    Check(skills.TryStart(0, 0f, 0f) && !skills.TryStart(0, 0f, 0f), "A zero-duration skill still prevents same-frame duplicate casts.");
+    skills.Tick(3f);
+    Check(skills.GetRemaining(0) == 0f && skills.GetRemaining(1) == 0f, "Both skill cooldowns clamp to zero.");
+
     var travelType = typeof(Program).Assembly.GetType("ProjectileTravel");
     Check(travelType != null, "ProjectileTravel is missing: spell range is not implemented.");
     dynamic travel = Activator.CreateInstance(travelType!, new object[] { 8f })!;
@@ -80,6 +99,7 @@ try
 
     Console.WriteLine("PASS: health starts full, applies damage, notifies, and dies once.");
     Console.WriteLine("PASS: weapon/death gate, repeated input, countdown and weapon swaps.");
+    Console.WriteLine("PASS: two independent skill cooldowns, shared casting lock, cancellation and zero-duration input.");
     Console.WriteLine("PASS: spell travel, exact range expiry and invalid movement inputs.");
     Console.WriteLine("PASS: normal and boss HP are independently configurable.");
     return 0;
